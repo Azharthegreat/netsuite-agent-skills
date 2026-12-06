@@ -1,0 +1,6 @@
+External ID,Subsidiary,Currency,Date,Posting Period,Account,Debit,Credit,Memo
+JE-EXAMPLE-001,Parent Company,USD,01/31/2026,Jan 2026,11000 Accounts Receivable,100.00,,Accrual
+JE-EXAMPLE-001,Parent Company,USD,01/31/2026,Jan 2026,40000 Sales,,100.00,Accrual
+JE-EXAMPLE-002,Parent Company,USD,01/31/2026,Jan 2026,60000 Rent Expense,250.50,-,Rent
+JE-EXAMPLE-002,Parent Company,USD,01/31/2026,Jan 2026,21000 Accrued Liabilities,-,150.25,Rent
+JE-EXAMPLE-002,Parent Company,USD,01/31/2026,Jan 2026,10000 Checking,-,100.25,Rent

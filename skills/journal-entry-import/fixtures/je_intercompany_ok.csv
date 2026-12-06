@@ -1,0 +1,5 @@
+External ID,Subsidiary,To Subsidiary,Line Subsidiary,Account,Debit,Credit
+IC-EXAMPLE-001,Parent Company : AU Subsid,Parent Company : CAN Subsid,Parent Company : AU Subsid,LCT Paid,100,-
+IC-EXAMPLE-001,Parent Company : AU Subsid,Parent Company : CAN Subsid,Parent Company : AU Subsid,WET Paid,-,100
+IC-EXAMPLE-001,Parent Company : AU Subsid,Parent Company : CAN Subsid,Parent Company : CAN Subsid,LCT Paid,100,-
+IC-EXAMPLE-001,Parent Company : AU Subsid,Parent Company : CAN Subsid,Parent Company : CAN Subsid,VAT on Purchases,-,100

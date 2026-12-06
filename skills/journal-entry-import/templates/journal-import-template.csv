@@ -1,0 +1,3 @@
+External ID,Subsidiary,Currency,Date,Posting Period,Reversal Date,Memo,Journal Entry - Line: Account,Journal Entry - Line: Debit,Journal Entry - Line: Credit,Journal Entry - Line: Memo,Journal Entry - Line: Department,Journal Entry - Line: Class,Journal Entry - Line: Location
+JE-EXAMPLE-001,Example Parent,USD,01/31/2026,Jan 2026,02/01/2026,Month end accrual,60000 Rent Expense,1000.00,,Rent accrual,Finance,,
+JE-EXAMPLE-001,Example Parent,USD,01/31/2026,Jan 2026,02/01/2026,Month end accrual,21000 Accrued Liabilities,,1000.00,Rent accrual,Finance,,

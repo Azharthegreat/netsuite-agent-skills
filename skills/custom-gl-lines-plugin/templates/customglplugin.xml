@@ -1,0 +1,16 @@
+<!-- SDF object for a Custom GL Lines plug-in implementation. Shape taken from Oracle's
+     "Custom GL Lines Plug-ins as XML Definitions" topic. Replace the placeholders.
+     Oracle's page says scriptid must match the script file name without its extension: verify. -->
+<customglplugin scriptid="customscript_example_gl">
+    <name>Example fee GL lines</name>
+    <description>Adds a fee pair of lines. Placeholder.</description>
+    <status>TESTING</status>
+    <loglevel>DEBUG</loglevel>
+    <isinactive>F</isinactive>
+    <notifyadmins>F</notifyadmins>
+    <notifyemails></notifyemails>
+    <notifyowner>T</notifyowner>
+    <notifyuser>F</notifyuser>
+    <runasrole></runasrole>
+    <scriptfile>[/SuiteScripts/customscript_example_gl.js]</scriptfile>
+</customglplugin>

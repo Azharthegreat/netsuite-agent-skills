@@ -1,0 +1,6 @@
+# One account per line, as shown in Lists > Accounting > Accounts
+10000 Checking
+11000 Accounts Receivable
+21000 Accrued Liabilities
+40000 Sales
+60000 Rent Expense

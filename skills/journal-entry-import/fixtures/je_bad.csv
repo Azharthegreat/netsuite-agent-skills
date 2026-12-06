@@ -1,0 +1,11 @@
+External ID,Subsidiary,Currency,Date,Posting Period,Account,Debit,Credit,Memo
+JE-EXAMPLE-101,Parent Company,USD,01/31/2026,Jan 2026,11000 Accounts Receivable,100.00,,Out of balance
+JE-EXAMPLE-101,Parent Company,USD,01/31/2026,Jan 2026,40000 Sales,,99.00,Out of balance
+JE-EXAMPLE-102,Parent Company,USD,01/31/2026,Jan 2026,60000 Rent Expense,50.00,,Mixed currency
+JE-EXAMPLE-102,Parent Company,EUR,01/31/2026,Jan 2026,10000 Checking,,50.00,Mixed currency
+JE-EXAMPLE-103,Parent Company,USD,01/31/2026,Jan 2026,,75.00,,Missing account
+JE-EXAMPLE-103,Parent Company,USD,01/31/2026,Jan 2026,10000 Checking,,75.00,Missing account
+JE-EXAMPLE-104,Parent Company,USD,01/31/2026,Jan 2026, 60000 Rent Expense,10.005,,Bad account and decimals
+JE-EXAMPLE-104,Parent Company,USD,01/31/2026,Jan 2026,10000 Checking,,10.01,Bad account and decimals
+JE-EXAMPLE-105,Parent Company,USD,01/31/2026,Jan 2026,10000 Checking,5.00,,One line only
+,,,,,,215.00,,
