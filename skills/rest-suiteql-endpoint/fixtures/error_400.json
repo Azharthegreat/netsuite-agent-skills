@@ -1,0 +1,11 @@
+{
+  "type": "https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html#sec10.4.1",
+  "title": "Bad Request",
+  "status": 400,
+  "o:errorDetails": [
+    {
+      "detail": "Invalid search query.",
+      "o:errorCode": "INVALID_CONTENT"
+    }
+  ]
+}

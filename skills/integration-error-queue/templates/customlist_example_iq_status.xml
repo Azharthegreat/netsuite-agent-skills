@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Status list for the integration queue. Save as Objects/customlist_example_iq_status.xml.
+  The file name must equal the scriptid.
+
+  After deploy, open the list in the UI and note the internal id of each value. The processor
+  template has a STATUS constant that must hold those ids. They are usually 1 to 4 in the order
+  created, but confirm in your account (Setup > Customization > Lists, Records, & Fields > Lists).
+  Verify the element set against a UI-built list imported with suitecloud object:import.
+  Sandbox first. Ask before any production deploy.
+-->
+<customlist scriptid="customlist_example_iq_status">
+    <description>Status of an integration queue row</description>
+    <isinactive>F</isinactive>
+    <isordered>T</isordered>
+    <name>Example Queue Status</name>
+    <customvalues>
+        <customvalue scriptid="val_example_iq_pending">
+            <abbreviation>Pending</abbreviation>
+            <isinactive>F</isinactive>
+            <value>Pending</value>
+        </customvalue>
+        <customvalue scriptid="val_example_iq_retry">
+            <abbreviation>Retry</abbreviation>
+            <isinactive>F</isinactive>
+            <value>Retry</value>
+        </customvalue>
+        <customvalue scriptid="val_example_iq_done">
+            <abbreviation>Done</abbreviation>
+            <isinactive>F</isinactive>
+            <value>Done</value>
+        </customvalue>
+        <customvalue scriptid="val_example_iq_dead">
+            <abbreviation>Dead</abbreviation>
+            <isinactive>F</isinactive>
+            <value>Dead</value>
+        </customvalue>
+    </customvalues>
+</customlist>
