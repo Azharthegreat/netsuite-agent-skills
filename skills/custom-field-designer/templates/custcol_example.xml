@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Transaction line (column) field. Built from Oracle's transactioncolumncustomfield samples.
+  Save as Objects/custcol_example_gift_wrap.xml. File name must equal the scriptid.
+  Set only the col* flags for the transaction types that need the column.
+  Sandbox first. Ask before any production deploy.
+-->
+<transactioncolumncustomfield scriptid="custcol_example_gift_wrap">
+    <label>Gift Wrap (example)</label>
+    <fieldtype>CHECKBOX</fieldtype>
+    <colsale>T</colsale>
+    <colpurchase>F</colpurchase>
+    <colopportunity>F</colopportunity>
+    <colitemfulfillment>F</colitemfulfillment>
+    <defaultchecked>F</defaultchecked>
+    <displaytype>NORMAL</displaytype>
+    <ismandatory>F</ismandatory>
+    <storevalue>T</storevalue>
+    <accesslevel>2</accesslevel>
+    <searchlevel>2</searchlevel>
+    <roleaccesses>
+        <roleaccess>
+            <accesslevel>1</accesslevel>
+            <role>ACCOUNTANT</role>
+            <searchlevel>1</searchlevel>
+        </roleaccess>
+    </roleaccesses>
+</transactioncolumncustomfield>

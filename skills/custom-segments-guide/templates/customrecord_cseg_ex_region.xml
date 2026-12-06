@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Value record for the segment cseg_ex_region. Oracle says every segment needs a customrecordtype
+  object that holds its values as instance structures, and that the SuiteCloud IDE plug-in
+  creates it on import. The simplest safe route: build the segment in a sandbox UI, import it,
+  and use the imported pair as your starting point. This file shows the link only.
+  The instances structure is not reproduced because its format is not in the pages read:
+  verify in your account.
+  Save as Objects/customrecord_cseg_ex_region.xml. The file name must equal the scriptid.
+-->
+<customrecordtype scriptid="customrecord_cseg_ex_region">
+    <customsegment>[scriptid=cseg_ex_region]</customsegment>
+    <recordname>Region (example)</recordname>
+    <includename>T</includename>
+</customrecordtype>

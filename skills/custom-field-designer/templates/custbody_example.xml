@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Transaction body field. Built from Oracle's transactionbodycustomfield minimal sample.
+  Save as Objects/custbody_example_rep_email.xml. File name must equal the scriptid.
+  For sourcing, create the field once in a sandbox UI, import it, and copy the sourcelist and
+  sourcefrom values it writes. Oracle's page does not explain them.
+  Sandbox first. Ask before any production deploy.
+-->
+<transactionbodycustomfield scriptid="custbody_example_rep_email">
+    <label>Sales Rep Email (example)</label>
+    <fieldtype>EMAIL</fieldtype>
+    <description>Copy of the sales rep email at the time the order was created</description>
+    <bodysale>T</bodysale>
+    <bodypurchase>F</bodypurchase>
+    <bodyopportunity>F</bodyopportunity>
+    <storevalue>T</storevalue>
+    <displaytype>NORMAL</displaytype>
+    <subtab>TRANSACTIONMAIN</subtab>
+    <ismandatory>F</ismandatory>
+    <accesslevel>2</accesslevel>
+    <searchlevel>2</searchlevel>
+    <roleaccesses>
+        <roleaccess>
+            <accesslevel>1</accesslevel>
+            <role>ACCOUNTANT</role>
+            <searchlevel>1</searchlevel>
+        </roleaccess>
+    </roleaccesses>
+</transactionbodycustomfield>

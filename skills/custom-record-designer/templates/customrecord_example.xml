@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Child custom record with a parent pointer. Built from Oracle's customrecordtype sample.
+  Save as Objects/customrecord_example_visit.xml. The file name must equal the scriptid.
+  Replace every "example" name. Import a UI-built record type to see all elements your account writes.
+  Sandbox first. Ask before any production deploy.
+-->
+<customrecordtype scriptid="customrecord_example_visit">
+    <accesstype>CUSTRECORDENTRYPERM</accesstype>
+    <allowattachments>T</allowattachments>
+    <allowinlinedeleting>F</allowinlinedeleting>
+    <allowinlinedetaching>T</allowinlinedetaching>
+    <allowinlineediting>F</allowinlineediting>
+    <allowmobileaccess>F</allowmobileaccess>
+    <allownumberingoverride>F</allownumberingoverride>
+    <allowquickadd>F</allowquickadd>
+    <allowquicksearch>F</allowquicksearch>
+    <allowuiaccess>T</allowuiaccess>
+    <description>Service visit logged against a piece of equipment</description>
+    <enabledle>F</enabledle>
+    <enablekeywords>T</enablekeywords>
+    <enablemailmerge>F</enablemailmerge>
+    <enablenumbering>T</enablenumbering>
+    <enableoptimisticlocking>T</enableoptimisticlocking>
+    <enablesystemnotes>T</enablesystemnotes>
+    <hierarchical>F</hierarchical>
+    <iconbuiltin>T</iconbuiltin>
+    <iconindex>30</iconindex>
+    <includeinsearchmenu>T</includeinsearchmenu>
+    <includename>F</includename>
+    <isinactive>F</isinactive>
+    <isordered>F</isordered>
+    <numberinginit>1</numberinginit>
+    <numberingmindigits>5</numberingmindigits>
+    <numberingprefix>V-</numberingprefix>
+    <numberingsuffix></numberingsuffix>
+    <recordname>Example Service Visit</recordname>
+    <showcreationdate>T</showcreationdate>
+    <showcreationdateonlist>T</showcreationdateonlist>
+    <showid>F</showid>
+    <showlastmodified>F</showlastmodified>
+    <showlastmodifiedonlist>F</showlastmodifiedonlist>
+    <shownotes>T</shownotes>
+    <showowner>F</showowner>
+    <showownerallowchange>F</showownerallowchange>
+    <showowneronlist>F</showowneronlist>
+    <!--
+      To use a permission list instead, set accesstype to USEPERMISSIONLIST and add:
+      <permissions>
+          <permission>
+              <permittedrole>BOOKKEEPER</permittedrole>
+              <permittedlevel>VIEW</permittedlevel>
+              <restriction>EDIT</restriction>
+          </permission>
+      </permissions>
+      For a custom role use [scriptid=customrole_example]. Levels: NONE, VIEW, CREATE, EDIT, FULL.
+    -->
+    <customrecordcustomfields>
+        <customrecordcustomfield scriptid="custrecord_example_visit_equipment">
+            <accesslevel>2</accesslevel>
+            <allowquickadd>F</allowquickadd>
+            <displaytype>NORMAL</displaytype>
+            <fieldtype>SELECT</fieldtype>
+            <isparent>T</isparent>
+            <label>Equipment</label>
+            <ismandatory>T</ismandatory>
+            <selectrecordtype>[scriptid=customrecord_example_equipment]</selectrecordtype>
+            <storevalue>T</storevalue>
+            <!-- parentsubtab: verify the value for a custom parent in your account. -->
+        </customrecordcustomfield>
+        <customrecordcustomfield scriptid="custrecord_example_visit_notes">
+            <accesslevel>2</accesslevel>
+            <allowquickadd>F</allowquickadd>
+            <displaytype>NORMAL</displaytype>
+            <fieldtype>TEXTAREA</fieldtype>
+            <label>Visit Notes</label>
+            <ismandatory>F</ismandatory>
+            <storevalue>T</storevalue>
+        </customrecordcustomfield>
+    </customrecordcustomfields>
+</customrecordtype>

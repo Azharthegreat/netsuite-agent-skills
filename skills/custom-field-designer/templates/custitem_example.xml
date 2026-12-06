@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Item field. Built from Oracle's itemcustomfield sample (the sample's appliesto flags,
+  itemsubtype and subtab). Save as Objects/custitem_example_care_note.xml.
+  File name must equal the scriptid. If appliestoinventory is present, reference the
+  INVENTORY feature in the project manifest.
+  Sandbox first. Ask before any production deploy.
+-->
+<itemcustomfield scriptid="custitem_example_care_note">
+    <label>Care Note (example)</label>
+    <fieldtype>TEXT</fieldtype>
+    <appliestoinventory>T</appliestoinventory>
+    <appliestoservice>F</appliestoservice>
+    <appliestononinventory>F</appliestononinventory>
+    <itemsubtype>BOTH</itemsubtype>
+    <subtab>ITEMMAIN</subtab>
+    <storevalue>T</storevalue>
+    <displaytype>NORMAL</displaytype>
+    <ismandatory>F</ismandatory>
+    <accesslevel>2</accesslevel>
+    <searchlevel>2</searchlevel>
+    <roleaccesses>
+        <roleaccess>
+            <accesslevel>1</accesslevel>
+            <role>ACCOUNTANT</role>
+            <searchlevel>1</searchlevel>
+        </roleaccess>
+    </roleaccesses>
+</itemcustomfield>

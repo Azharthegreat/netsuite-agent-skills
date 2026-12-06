@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Custom segment. Built from Oracle's Custom Segment Object Structure sample.
+  Save as Objects/cseg_ex_region.xml. The file name must equal the scriptid.
+  hasglimpact cannot be changed after the first deploy. Confirm it with the user first.
+  The value record (customrecord_cseg_ex_region) is in customrecord_cseg_ex_region.xml.
+  Sandbox first. Ask before any production deploy.
+-->
+<customsegment scriptid="cseg_ex_region">
+    <defaultrecordaccesslevel>VIEW</defaultrecordaccesslevel>
+    <defaultsearchaccesslevel>VIEW</defaultsearchaccesslevel>
+    <fieldtype>SELECT</fieldtype>
+    <hasglimpact>F</hasglimpact>
+    <ismandatory>F</ismandatory>
+    <label>Region (example)</label>
+    <recordtype>[scriptid=customrecord_cseg_ex_region]</recordtype>
+    <valuesdisplayorder>SUBLIST</valuesdisplayorder>
+    <segmentapplication>
+        <transactionbody>
+            <applications>
+                <application>
+                    <id>[scriptid=customtransaction_example]</id>
+                    <isapplied>T</isapplied>
+                </application>
+            </applications>
+        </transactionbody>
+        <transactionline>
+        </transactionline>
+        <entities>
+        </entities>
+        <crm>
+        </crm>
+        <items>
+            <subtype>BOTH</subtype>
+        </items>
+        <customrecords>
+            <applications>
+                <application>
+                    <id>[scriptid=customrecord_example]</id>
+                    <isapplied>T</isapplied>
+                </application>
+            </applications>
+        </customrecords>
+    </segmentapplication>
+    <permissions>
+        <permission>
+            <recordaccesslevel>VIEW</recordaccesslevel>
+            <role>ACCOUNTANT</role>
+            <searchaccesslevel>VIEW</searchaccesslevel>
+            <valuemgmtaccesslevel>FULL</valuemgmtaccesslevel>
+        </permission>
+    </permissions>
+</customsegment>
