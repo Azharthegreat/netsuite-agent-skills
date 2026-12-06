@@ -1,0 +1,8 @@
+{
+  "suitescript2": {
+    "files": [
+      "Modules/Example/SuiteScript2/Acme.Example.Model.js",
+      "Modules/Example/SuiteScript2/Acme.Example.Service.ss"
+    ]
+  }
+}

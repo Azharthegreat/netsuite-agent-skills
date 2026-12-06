@@ -1,0 +1,12 @@
+# Example robots.txt for one domain. Replace placeholders, then test against real URLs before uploading to
+# Documents > Files > File Cabinet > Web Site Hosting Files > Live Hosting Files.
+# One file per domain if domains share a hosting root (see the redirect note in the Sitemap Generator topic).
+
+User-agent: *
+# Facets in the URL path whose values only filter content already reachable through categories:
+Disallow: */color/*
+Disallow: */size/*
+# Delete the two lines above if your facets are URL parameters (Elbrus and later); no rule is needed then.
+
+# Add this line once, after the first sitemap generation. Use the index file name from Sitemap Files.
+sitemap: https://www.example.com/sitemap_www.example.com_Index.xml

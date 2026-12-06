@@ -1,0 +1,26 @@
+// Example module: Modules/AcmeVariables@1.0.0/Sass/_acme-variables.scss
+// Declare the file in manifest.json (sass.files) and import it from each application entry point
+// that needs it, for example Modules/Shopping@<version>/shopping.scss:
+//   @import "../AcmeVariables@1.0.0/Sass/acme-variables";
+// The editable() comment must start right after the declaration. Use double quotes in the JSON.
+
+$acme-accent-color: #1a4d8f; /* editable({
+    "type": "color",
+    "label": "Accent Color",
+    "description": "Used for links and secondary buttons."
+})*/
+
+$acme-heading-weight: 600; /* editable({
+    "type": "string",
+    "label": "Heading Weight",
+    "options": [
+        {"value": 400, "text": "normal"},
+        {"value": 600, "text": "semibold"},
+        {"value": 800, "text": "bold"}
+    ]
+})*/
+
+.acme-banner {
+  border-top: 4px solid $acme-accent-color;
+  font-weight: $acme-heading-weight;
+}

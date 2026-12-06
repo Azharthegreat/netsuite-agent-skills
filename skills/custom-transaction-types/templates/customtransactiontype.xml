@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Basic style custom transaction type, adapted from Oracle's SDF example.
+  File name must match the scriptid: customtransaction_example_accrual.xml
+  Not in the XML, set in the NetSuite UI after deploy: the Account field (required for Basic style),
+  Document Numbers and Transaction Numbers fields, custom forms.
+  Enable the Custom Transactions feature in the target account before deploying.
+  Sales style uses a customsale prefix, Purchase style uses custompurchase.
+  iscredit T: the offset Account is credited and the Lines accounts are debited when an instance
+  posts (an accrual: debit expense lines, credit the accrued liability). F reverses it. It cannot
+  change once instances exist.
+-->
+<customtransactiontype scriptid="customtransaction_example_accrual">
+  <iscredit>T</iscredit>
+  <isposting>F</isposting>
+  <isvoidable>F</isvoidable>
+  <name>Example Accrual</name>
+  <showstatus>T</showstatus>
+  <subliststyle>BASIC</subliststyle>
+  <segments>
+    <classmandatory>F</classmandatory>
+    <classposition>NONE</classposition>
+    <departmentmandatory>F</departmentmandatory>
+    <departmentposition>HEADER</departmentposition>
+    <locationmandatory>F</locationmandatory>
+    <locationposition>LINE</locationposition>
+  </segments>
+  <statuses>
+    <status scriptid="open_status">
+      <id>A</id>
+      <description>Open</description>
+      <posting>F</posting>
+    </status>
+    <status scriptid="approved_status">
+      <id>B</id>
+      <description>Approved</description>
+      <posting>T</posting>
+    </status>
+  </statuses>
+  <permissions>
+    <permission>
+      <permittedlevel>FULL</permittedlevel>
+      <permittedrole>[scriptid=customrole_example_finance]</permittedrole>
+    </permission>
+  </permissions>
+</customtransactiontype>

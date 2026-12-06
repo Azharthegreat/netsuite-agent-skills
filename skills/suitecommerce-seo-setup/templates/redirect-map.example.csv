@@ -1,0 +1,4 @@
+domain,redirect_from,redirect_to
+www.example.com,/old-category/old-item,/new-category/new-item
+www.example.com,/womens/blouses*,/womens/newcat/blouses
+www.example.com,/discontinued-item,/
