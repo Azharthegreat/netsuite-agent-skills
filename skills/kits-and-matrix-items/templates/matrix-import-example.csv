@@ -1,0 +1,6 @@
+External ID,Item Name/Number,Display Name/Code,Color,Size,Matrix Type,Subitem of
+EXAMPLE-100,ExampleSweater,Example Sweater,,,Parent Matrix Item,
+EXAMPLE-101,ExampleSweater-EcruS,Example Sweater,Ecru,S,Child Matrix Item,ExampleSweater
+EXAMPLE-102,ExampleSweater-EcruM,Example Sweater,Ecru,M,Child Matrix Item,ExampleSweater
+EXAMPLE-103,ExampleSweater-RoseS,Example Sweater,Rose,S,Child Matrix Item,ExampleSweater
+EXAMPLE-104,ExampleSweater-RoseM,Example Sweater,Rose,M,Child Matrix Item,ExampleSweater
