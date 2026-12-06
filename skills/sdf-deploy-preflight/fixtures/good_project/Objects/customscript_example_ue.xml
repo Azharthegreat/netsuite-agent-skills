@@ -1,0 +1,11 @@
+<usereventscript scriptid="customscript_example_ue">
+  <name>Example user event</name>
+  <scriptfile>[/SuiteScripts/example/example_ue.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_example_ue">
+      <isdeployed>T</isdeployed>
+      <status>TESTING</status>
+      <recordtype>CUSTOMER</recordtype>
+    </scriptdeployment>
+  </scriptdeployments>
+</usereventscript>

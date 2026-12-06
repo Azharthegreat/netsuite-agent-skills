@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "about": "Usage unit limits per script type and per Map/Reduce stage used by governance_guard.py. Editable. Verify against the current Script Type Usage Unit Limits help topic.",
+  "table_checked": "2026-11-13",
+  "limits": [
+    {
+      "script_type": "ClientScript",
+      "label": "Client",
+      "entry_points": [
+        "pageInit",
+        "fieldChanged",
+        "postSourcing",
+        "sublistChanged",
+        "lineInit",
+        "validateField",
+        "validateLine",
+        "validateInsert",
+        "validateDelete",
+        "saveRecord",
+        "localizationContextEnter",
+        "localizationContextExit"
+      ],
+      "units": 1000,
+      "source": "Script Type Usage Unit Limits help topic",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "UserEventScript",
+      "label": "User Event",
+      "entry_points": [
+        "beforeLoad",
+        "beforeSubmit",
+        "afterSubmit"
+      ],
+      "units": 1000,
+      "source": "Script Type Usage Unit Limits help topic",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "Suitelet",
+      "label": "Suitelet",
+      "entry_points": [
+        "onRequest"
+      ],
+      "units": 1000,
+      "source": "Script Type Usage Unit Limits help topic",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "Portlet",
+      "label": "Portlet",
+      "entry_points": [
+        "render"
+      ],
+      "units": 1000,
+      "source": "Script Type Usage Unit Limits help topic",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "WorkflowActionScript",
+      "label": "Workflow Action",
+      "entry_points": [
+        "onAction"
+      ],
+      "units": 1000,
+      "source": "Script Type Usage Unit Limits help topic",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "MassUpdateScript",
+      "label": "Mass Update",
+      "entry_points": [
+        "each"
+      ],
+      "units": 1000,
+      "source": "Script Type Usage Unit Limits help topic. Stated per record or per execution of the script",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "Restlet",
+      "label": "RESTlet",
+      "entry_points": [
+        "get",
+        "post",
+        "put",
+        "delete"
+      ],
+      "units": 5000,
+      "source": "Script Type Usage Unit Limits help topic",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "ScheduledScript",
+      "label": "Scheduled",
+      "entry_points": [
+        "execute"
+      ],
+      "units": 10000,
+      "source": "Script Type Usage Unit Limits help topic",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "BundleInstallationScript",
+      "label": "Bundle Installation",
+      "entry_points": [
+        "beforeInstall",
+        "afterInstall",
+        "beforeUpdate",
+        "afterUpdate",
+        "beforeUninstall"
+      ],
+      "units": 10000,
+      "source": "Script Type Usage Unit Limits help topic",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "SDFInstallationScript",
+      "label": "SDF Installation",
+      "entry_points": [
+        "run"
+      ],
+      "units": 10000,
+      "source": "Script Type Usage Unit Limits help topic",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "MapReduceScript",
+      "label": "Map/Reduce getInputData",
+      "entry_points": [
+        "getInputData"
+      ],
+      "units": 10000,
+      "per": "invocation",
+      "source": "Map/Reduce Governance help topic, Hard Limits on Function Invocations",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "MapReduceScript",
+      "label": "Map/Reduce map",
+      "entry_points": [
+        "map"
+      ],
+      "units": 1000,
+      "per": "invocation",
+      "source": "Map/Reduce Governance help topic, Hard Limits on Function Invocations",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "MapReduceScript",
+      "label": "Map/Reduce reduce",
+      "entry_points": [
+        "reduce"
+      ],
+      "units": 5000,
+      "per": "invocation",
+      "source": "Map/Reduce Governance help topic, Hard Limits on Function Invocations",
+      "checked": "2026-11-13"
+    },
+    {
+      "script_type": "MapReduceScript",
+      "label": "Map/Reduce summarize",
+      "entry_points": [
+        "summarize"
+      ],
+      "units": 10000,
+      "per": "invocation",
+      "source": "Map/Reduce Governance help topic, Hard Limits on Function Invocations",
+      "checked": "2026-11-13"
+    }
+  ],
+  "result_caps": {
+    "ResultSet.each": {
+      "rows": 4000,
+      "source": "N/search help, ResultSet.each(callback): up to 4000 results",
+      "checked": "2026-11-13"
+    },
+    "ResultSet.getRange": {
+      "rows": 1000,
+      "source": "N/search help, ResultSet.getRange(options): at most 1,000 results per call",
+      "checked": "2026-11-13"
+    },
+    "PagedData.defaultPageSize": {
+      "rows": 50,
+      "source": "N/search help, Search.runPaged(options): pageSize defaults to 50, minimum 5, maximum 1,000. Used when a runPaged call gives no pageSize",
+      "checked": "2026-11-13"
+    }
+  }
+}

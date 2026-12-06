@@ -1,0 +1,5 @@
+name,permkey,permlevel,restriction,role
+Custom Fields,ADMI_CUSTFIELD,4,-1,123
+Example Permission A,EXAMPLE_PERM_A,1,-1,123
+Example Permission B,EXAMPLE_PERM_B,3,-1,123
+Example Custom Record,EXAMPLE_CUSTREC,2,10,123

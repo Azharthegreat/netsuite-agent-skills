@@ -1,0 +1,133 @@
+{
+  "tool": "governance_guard",
+  "version": "1.0.0",
+  "notice": "static estimate, verify in your account",
+  "assume_rows": 400,
+  "assume_rows_is_default": false,
+  "costs_checked": "2026-11-13",
+  "limits_checked": "2026-11-13",
+  "result_caps": {
+    "ResultSet.each": 4000,
+    "ResultSet.getRange": 1000,
+    "PagedData.defaultPageSize": 50
+  },
+  "summary": {
+    "files_scanned": 1,
+    "entry_points": 1,
+    "pass": 0,
+    "warn": 0,
+    "fail": 1,
+    "files_not_analysed": 0,
+    "unreached_calls": 0,
+    "findings": 1,
+    "verdict": "FAIL",
+    "exit_code": 2
+  },
+  "files": [
+    {
+      "file": "ue_so_lines.js",
+      "api_version": "2.1",
+      "script_type": "UserEventScript",
+      "role": "entry",
+      "notes": [],
+      "entry_points": [
+        {
+          "name": "afterSubmit",
+          "line": 15,
+          "limit": 1000,
+          "limit_label": "User Event",
+          "limit_per": "execution",
+          "fixed_units": 30,
+          "per_iteration_units": 8,
+          "nested_units": 0,
+          "per_page_units": 0,
+          "page_costs": [],
+          "max_safe_iterations": 121,
+          "assumed_rows": 400,
+          "projected_units": 3230,
+          "verdict": "FAIL",
+          "reasons": [
+            "3,230 units at 400 rows is over the limit of 1,000"
+          ],
+          "usage_guarded_loops": [],
+          "contributors": [
+            {
+              "file": "ue_so_lines.js",
+              "line": 20,
+              "call": "record.load",
+              "units": 10,
+              "counted_as": "fixed",
+              "loop_depth": 0,
+              "page_size": null,
+              "flags": [],
+              "detail": "salesorder, transaction rate",
+              "via": []
+            },
+            {
+              "file": "ue_so_lines.js",
+              "line": 34,
+              "call": "record.load",
+              "units": 5,
+              "counted_as": "per_iteration",
+              "loop_depth": 1,
+              "page_size": null,
+              "flags": [],
+              "detail": "inventoryitem, other rate",
+              "via": []
+            },
+            {
+              "file": "ue_so_lines.js",
+              "line": 38,
+              "call": "search.lookupFields",
+              "units": 1,
+              "counted_as": "per_iteration",
+              "loop_depth": 1,
+              "page_size": null,
+              "flags": [],
+              "detail": "",
+              "via": []
+            },
+            {
+              "file": "ue_so_lines.js",
+              "line": 45,
+              "call": "record.submitFields",
+              "units": 2,
+              "counted_as": "per_iteration",
+              "loop_depth": 1,
+              "page_size": null,
+              "flags": [],
+              "detail": "customrecord_line_audit, custom rate",
+              "via": []
+            },
+            {
+              "file": "ue_so_lines.js",
+              "line": 59,
+              "call": "Record.save",
+              "units": 20,
+              "counted_as": "fixed",
+              "loop_depth": 0,
+              "page_size": null,
+              "flags": [],
+              "detail": "salesorder, transaction rate",
+              "via": []
+            }
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "code": "GOV001",
+          "title": "record.load in a loop, used only to read fields",
+          "file": "ue_so_lines.js",
+          "line": 34,
+          "message": "record.load runs inside a loop and 'item' is only read with getValue or getText. search.lookupFields reads the same fields for 1 unit, and one search before the loop reads them for every row at once.",
+          "fix_pattern": "lookupFields, or hoist the search and build a lookup map",
+          "entry_points": [
+            "afterSubmit"
+          ]
+        }
+      ],
+      "unreached_calls": []
+    }
+  ]
+}

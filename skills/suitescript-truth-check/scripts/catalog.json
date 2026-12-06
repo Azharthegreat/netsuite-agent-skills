@@ -1,0 +1,1304 @@
+{
+  "schema_version": 1,
+  "catalog_version": "1.0.1",
+  "release": "NetSuite 2026.2",
+  "checked_date": "2026-11-13",
+  "source": "SuiteScript 2.1 module reference in the NetSuite Help Center, online edition.",
+  "notes": [
+    "A module with complete true has its full member table transcribed for the release above.",
+    "A module with complete false is partial: unknown members are reported as unverified.",
+    "An enum with an empty values list is known by name only: its values are reported as unverified.",
+    "This file is data written by the skill author. It is not an Oracle product and can lag a release.",
+    "Object member lists start from the object's members table. A method that has its own help page but no row in that table is added when found: Record.moveLine was added on 2026-11-13."
+  ],
+  "unlisted_prefixes": ["N/commerce/"],
+  "modules": {
+    "N/action": {
+      "side": "both",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/auth": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/cache": {
+      "side": "server",
+      "complete": true,
+      "methods": ["getCache"],
+      "properties": [],
+      "objects": ["Cache"],
+      "promise": [],
+      "returns": {
+        "getCache": "cache.Cache"
+      },
+      "enums": {
+        "Scope": {
+          "complete": true,
+          "values": ["PRIVATE", "PROTECTED", "PUBLIC"]
+        }
+      }
+    },
+    "N/certificateControl": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/compress": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/config": {
+      "side": "server",
+      "complete": true,
+      "methods": ["load"],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {
+        "load": "record.Record"
+      },
+      "enums": {
+        "Type": {
+          "complete": false,
+          "values": [
+            "ACCOUNTING_PERIODS", "ACCOUNTING_PREFERENCES", "COMPANY_INFORMATION", "COMPANY_PREFERENCES",
+            "FEATURES", "MANUFACTURING_PREFERENCES", "TAX_PERIODS", "TIME_POST", "TIME_VOID",
+            "USER_PREFERENCES"
+          ]
+        }
+      }
+    },
+    "N/crypto": {
+      "side": "server",
+      "complete": true,
+      "methods": [
+        "checkPasswordField", "createCipher", "createDecipher", "createHash", "createHmac",
+        "createSecretKey"
+      ],
+      "properties": [],
+      "objects": ["Cipher", "CipherPayload", "Decipher", "Hash", "Hmac", "SecretKey"],
+      "promise": [],
+      "returns": {},
+      "enums": {
+        "EncryptionAlg": {
+          "complete": false,
+          "values": []
+        },
+        "HashAlg": {
+          "complete": false,
+          "values": []
+        },
+        "Padding": {
+          "complete": false,
+          "values": []
+        }
+      }
+    },
+    "N/crypto/certificate": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/crypto/random": {
+      "side": "verify",
+      "complete": false,
+      "note": "Module name only. The modules table says client and server, with server support limited to SuiteScript 2.1.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/currency": {
+      "side": "both",
+      "complete": true,
+      "methods": ["exchangeRate"],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/currentRecord": {
+      "side": "client",
+      "complete": true,
+      "methods": ["get"],
+      "properties": [],
+      "objects": ["Column", "CurrentRecord", "Field", "Sublist"],
+      "promise": ["get"],
+      "returns": {
+        "get": "currentRecord.CurrentRecord"
+      },
+      "enums": {}
+    },
+    "N/dataset": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/datasetLink": {
+      "side": "verify",
+      "complete": false,
+      "note": "Module name only. Not in the modules table read for this catalog; kept so the name is not reported as a misspelling of N/dataset.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/documentCapture": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/email": {
+      "side": "both",
+      "complete": true,
+      "methods": ["send", "sendBulk", "sendCampaignEvent"],
+      "properties": [],
+      "objects": [],
+      "promise": ["send", "sendBulk", "sendCampaignEvent"],
+      "returns": {},
+      "enums": {}
+    },
+    "N/encode": {
+      "side": "server",
+      "complete": true,
+      "methods": ["convert"],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {
+        "Encoding": {
+          "complete": false,
+          "values": []
+        }
+      }
+    },
+    "N/error": {
+      "side": "verify",
+      "complete": true,
+      "note": "The module page lists every member as server scripts. Side is left as verify so a client script is not failed on this module without a check in the account.",
+      "methods": ["create"],
+      "properties": [],
+      "objects": ["SuiteScriptError"],
+      "promise": [],
+      "returns": {},
+      "enums": {
+        "Type": {
+          "complete": false,
+          "values": []
+        }
+      }
+    },
+    "N/file": {
+      "side": "server",
+      "complete": true,
+      "methods": ["copy", "create", "delete", "load"],
+      "properties": [],
+      "objects": ["File", "Reader"],
+      "promise": [],
+      "returns": {
+        "copy": "file.File",
+        "create": "file.File",
+        "load": "file.File"
+      },
+      "enums": {
+        "Encoding": {
+          "complete": true,
+          "values": ["UTF_8", "WINDOWS_1252", "ISO_8859_1", "GB18030", "SHIFT_JIS", "MAC_ROMAN", "GB2312", "BIG5"]
+        },
+        "NameConflictResolution": {
+          "complete": false,
+          "values": []
+        },
+        "Type": {
+          "complete": false,
+          "values": [
+            "APPCACHE", "AUTOCAD", "BMPIMAGE", "CERTIFICATE", "CONFIG", "CSV", "EXCEL", "FLASH",
+            "FREEMARKER", "GIFIMAGE", "GZIP", "HTMLDOC", "ICON", "JAVASCRIPT", "JPGIMAGE", "JSON",
+            "MESSAGERFC", "MP3", "MPEGMOVIE", "MSPROJECT", "PDF", "PJPGIMAGE", "PLAINTEXT", "PNGIMAGE",
+            "POSTSCRIPT", "POWERPOINT", "QUICKTIME", "RTF", "SCSS", "SMS", "STYLESHEET", "SVG", "TAR",
+            "TIFFIMAGE", "VISIO", "WEBAPPPAGE", "WEBAPPSCRIPT", "WORD", "XMLDOC", "XSD", "ZIP"
+          ]
+        }
+      }
+    },
+    "N/format": {
+      "side": "both",
+      "complete": true,
+      "methods": ["format", "parse"],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {
+        "Type": {
+          "complete": false,
+          "values": [
+            "ADDRESS", "CCEXPDATE", "CCNUMBER", "CCVALIDFROM", "CHECKBOX", "CLOBTEXT", "COLOR", "CURRENCY",
+            "CURRENCY2", "DATE", "DATETIME", "DATETIMETZ", "DOCUMENT", "DYNAMICPRECISION", "EMAIL", "EMAILS",
+            "FLOAT", "FULLPHONE", "FUNCTION", "FURIGANA", "IDENTIFIER", "IDENTIFIERANYCASE", "INTEGER",
+            "MMYYDATE", "MULTISELECT", "NONNEGCURRENCY", "NONNEGFLOAT", "PACKAGE", "PERCENT", "PHONE",
+            "POSCURRENCY", "POSFLOAT", "POSINTEGER", "QUOTEDFUNCTION", "RADIO", "RATE", "RATEHIGHPRECISION",
+            "SELECT", "TEXT", "TEXTAREA", "TIME", "TIMEOFDAY", "TIMETRACK", "URL"
+          ]
+        },
+        "Timezone": {
+          "complete": false,
+          "values": []
+        }
+      }
+    },
+    "N/format/i18n": {
+      "side": "both",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/http": {
+      "side": "both",
+      "complete": true,
+      "note": "Request methods are client and server. The objects and enums are documented as server only.",
+      "methods": ["delete", "get", "post", "put", "request"],
+      "properties": [],
+      "objects": ["ClientResponse", "ServerRequest", "ServerResponse"],
+      "promise": ["delete", "get", "post", "put", "request"],
+      "returns": {
+        "delete": "http.ClientResponse",
+        "get": "http.ClientResponse",
+        "post": "http.ClientResponse",
+        "put": "http.ClientResponse",
+        "request": "http.ClientResponse"
+      },
+      "enums": {
+        "CacheDuration": {
+          "complete": false,
+          "values": []
+        },
+        "Method": {
+          "complete": false,
+          "values": []
+        },
+        "RedirectType": {
+          "complete": false,
+          "values": []
+        }
+      }
+    },
+    "N/https": {
+      "side": "both",
+      "complete": true,
+      "note": "createSecretKey, createSecureString, requestRestlet and requestSuiteTalkRest are documented as server only. The tool checks side per module, not per member.",
+      "methods": [
+        "createSecretKey", "createSecureString", "delete", "get", "post", "put", "request",
+        "requestRestlet", "requestSuitelet", "requestSuiteTalkRest"
+      ],
+      "properties": [],
+      "objects": ["ClientResponse", "SecureString", "ServerRequest", "ServerResponse"],
+      "promise": ["delete", "get", "post", "put", "request", "requestRestlet", "requestSuitelet"],
+      "returns": {
+        "delete": "http.ClientResponse",
+        "get": "http.ClientResponse",
+        "post": "http.ClientResponse",
+        "put": "http.ClientResponse",
+        "request": "http.ClientResponse",
+        "requestRestlet": "http.ClientResponse",
+        "requestSuitelet": "http.ClientResponse",
+        "requestSuiteTalkRest": "http.ClientResponse"
+      },
+      "enums": {
+        "CacheDuration": {
+          "complete": false,
+          "values": []
+        },
+        "Method": {
+          "complete": false,
+          "values": ["DELETE", "GET", "HEAD", "PUT", "POST"]
+        },
+        "RedirectType": {
+          "complete": false,
+          "values": []
+        },
+        "Encoding": {
+          "complete": false,
+          "values": []
+        },
+        "HashAlg": {
+          "complete": false,
+          "values": []
+        }
+      }
+    },
+    "N/https/clientCertificate": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/keyControl": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/llm": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/log": {
+      "side": "both",
+      "complete": true,
+      "note": "Client scripts attached to a form ignore N/log calls according to the module page.",
+      "methods": ["audit", "debug", "emergency", "error"],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/machineTranslation": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/manufacturing/productionCharges": {
+      "side": "verify",
+      "complete": false,
+      "note": "Module name only. No supported script type is listed.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/pgp": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/piremoval": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/plugin": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/portlet": {
+      "side": "client",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/query": {
+      "side": "both",
+      "complete": false,
+      "note": "Marked partial. Object members and enum values are not cataloged.",
+      "methods": [
+        "create", "createPeriod", "createRelativeDate", "delete", "listTables", "load", "runSuiteQL",
+        "runSuiteQLPaged"
+      ],
+      "properties": [],
+      "objects": [
+        "Column", "Component", "Condition", "Page", "PagedData", "PageRange", "Period", "RelativeDate",
+        "Result", "ResultSet", "Query", "Sort", "SuiteQL"
+      ],
+      "promise": ["load", "runSuiteQL", "runSuiteQLPaged"],
+      "returns": {},
+      "enums": {
+        "Aggregate": {
+          "complete": false,
+          "values": []
+        },
+        "DateId": {
+          "complete": false,
+          "values": []
+        },
+        "FieldContext": {
+          "complete": false,
+          "values": []
+        },
+        "Operator": {
+          "complete": false,
+          "values": []
+        },
+        "PeriodAdjustment": {
+          "complete": false,
+          "values": []
+        },
+        "PeriodCode": {
+          "complete": false,
+          "values": []
+        },
+        "PeriodType": {
+          "complete": false,
+          "values": []
+        },
+        "RelativeDateRange": {
+          "complete": false,
+          "values": []
+        },
+        "ReturnType": {
+          "complete": false,
+          "values": []
+        },
+        "SortLocale": {
+          "complete": false,
+          "values": []
+        },
+        "Type": {
+          "complete": false,
+          "values": []
+        }
+      }
+    },
+    "N/record": {
+      "side": "both",
+      "complete": true,
+      "methods": ["attach", "copy", "create", "delete", "detach", "load", "submitFields", "transform"],
+      "properties": [],
+      "objects": ["Column", "Field", "Macro", "Record", "Sublist"],
+      "promise": ["attach", "copy", "create", "delete", "detach", "load", "submitFields", "transform"],
+      "returns": {
+        "copy": "record.Record",
+        "create": "record.Record",
+        "load": "record.Record",
+        "transform": "record.Record"
+      },
+      "enums": {
+        "Type": {
+          "complete": false,
+          "values": [
+            "ACCOUNT", "ACCOUNTING_BOOK", "ACCOUNTING_CONTEXT", "ACCOUNTING_PERIOD",
+            "ADV_INTER_COMPANY_JOURNAL_ENTRY", "ALLOCATION_SCHEDULE", "AMORTIZATION_SCHEDULE",
+            "AMORTIZATION_TEMPLATE", "ASSEMBLY_BUILD", "ASSEMBLY_ITEM", "ASSEMBLY_UNBUILD",
+            "AUTOMATED_CLEARING_HOUSE", "BALANCE_TRX_BY_SEGMENTS", "BILLING_ACCOUNT", "BILLING_CLASS",
+            "BILLING_RATE_CARD", "BILLING_REVENUE_EVENT", "BILLING_SCHEDULE", "BIN", "BIN_TRANSFER",
+            "BIN_WORKSHEET", "BLANKET_PURCHASE_ORDER", "BOM", "BOM_REVISION", "BONUS", "BONUS_TYPE",
+            "BUDGET_EXCHANGE_RATE", "BULK_OWNERSHIP_TRANSFER", "BUNDLE_INSTALLATION_SCRIPT",
+            "CALENDAR_EVENT", "CAMPAIGN", "CAMPAIGN_RESPONSE", "CAMPAIGN_TEMPLATE",
+            "CARDHOLDER_AUTHENTICATION", "CASH_REFUND", "CASH_SALE", "CHARGE", "CHARGE_RULE", "CHECK",
+            "CLASSIFICATION", "CLIENT_SCRIPT", "CMS_CONTENT", "CMS_CONTENT_TYPE", "CMS_PAGE",
+            "COMMERCE_CATEGORY", "COMPETITOR", "CONSOLIDATED_EXCHANGE_RATE", "CONTACT", "CONTACT_CATEGORY",
+            "CONTACT_ROLE", "COST_CATEGORY", "COUPON_CODE", "CREDIT_CARD_CHARGE", "CREDIT_CARD_REFUND",
+            "CREDIT_MEMO", "CURRENCY", "CUSTOM_PURCHASE", "CUSTOM_SALE", "CUSTOMER", "CUSTOMER_CATEGORY",
+            "CUSTOMER_DEPOSIT", "CUSTOMER_MESSAGE", "CUSTOMER_PAYMENT", "CUSTOMER_PAYMENT_AUTHORIZATION",
+            "CUSTOM_RECORD", "CUSTOMER_REFUND", "CUSTOMER_STATUS", "CUSTOMER_SUBSIDIARY_RELATIONSHIP",
+            "CUSTOM_TRANSACTION", "DEPARTMENT", "DEPOSIT", "DEPOSIT_APPLICATION", "DESCRIPTION_ITEM",
+            "DISCOUNT_ITEM", "DOWNLOAD_ITEM", "EMAIL_TEMPLATE", "EMPLOYEE", "EMPLOYEE_CHANGE_REQUEST",
+            "EMPLOYEE_CHANGE_REQUEST_TYPE", "EMPLOYEE_EXPENSE_SOURCE_TYPE", "EMPLOYEE_STATUS",
+            "EMPLOYEE_TYPE", "ENTITY_ACCOUNT_MAPPING", "ESTIMATE", "EXPENSE_AMORTIZATION_EVENT",
+            "EXPENSE_CATEGORY", "EXPENSE_PLAN", "EXPENSE_REPORT", "EXPENSE_REPORT_POLICY",
+            "FAIR_VALUE_PRICE", "FINANCIAL_INSTITUTION", "FIXED_AMOUNT_PROJECT_REVENUE_RULE", "FOLDER",
+            "FORMAT_PROFILE", "FULFILLMENT_REQUEST", "GENERAL_TOKEN", "GENERIC_RESOURCE", "GIFT_CERTIFICATE",
+            "GIFT_CERTIFICATE_ITEM", "GLOBAL_ACCOUNT_MAPPING", "GLOBAL_INVENTORY_RELATIONSHIP",
+            "GL_NUMBERING_SEQUENCE", "GOAL", "IMPORTED_EMPLOYEE_EXPENSE", "INBOUND_SHIPMENT",
+            "INTERCOMP_ALLOCATION_SCHEDULE", "INTER_COMPANY_JOURNAL_ENTRY", "INTER_COMPANY_TRANSFER_ORDER",
+            "INVENTORY_ADJUSTMENT", "INVENTORY_COST_REVALUATION", "INVENTORY_COUNT", "INVENTORY_DETAIL",
+            "INVENTORY_ITEM", "INVENTORY_NUMBER", "INVENTORY_STATUS", "INVENTORY_STATUS_CHANGE",
+            "INVENTORY_TRANSFER", "INVOICE", "INVOICE_GROUP", "ISSUE", "ISSUE_PRODUCT",
+            "ISSUE_PRODUCT_VERSION", "ITEM_ACCOUNT_MAPPING", "ITEM_COLLECTION", "ITEM_COLLECTION_ITEM_MAP",
+            "ITEM_DEMAND_PLAN", "ITEM_FULFILLMENT", "ITEM_GROUP", "ITEM_LOCATION_CONFIGURATION",
+            "ITEM_PROCESS_FAMILY", "ITEM_PROCESS_GROUP", "ITEM_RECEIPT", "ITEM_REVISION", "ITEM_SUPPLY_PLAN",
+            "JOB", "JOB_STATUS", "JOB_TYPE", "JOURNAL_ENTRY", "KIT_ITEM", "LABOR_BASED_PROJECT_REVENUE_RULE",
+            "LEAD", "LOCATION", "LOT_NUMBERED_ASSEMBLY_ITEM", "LOT_NUMBERED_INVENTORY_ITEM",
+            "MANUFACTURING_COST_TEMPLATE", "MANUFACTURING_OPERATION_TASK", "MANUFACTURING_ROUTING",
+            "MAP_REDUCE_SCRIPT", "MARKUP_ITEM", "MASSUPDATE_SCRIPT", "MEM_DOC",
+            "MERCHANDISE_HIERARCHY_LEVEL", "MERCHANDISE_HIERARCHY_NODE", "MERCHANDISE_HIERARCHY_VERSION",
+            "MESSAGE", "MFG_PLANNED_TIME", "NEXUS", "NON_INVENTORY_ITEM", "NOTE", "NOTE_TYPE", "OPPORTUNITY",
+            "ORDER_RESERVATION", "ORDER_SCHEDULE", "ORDER_TYPE", "OTHER_CHARGE_ITEM", "OTHER_NAME",
+            "OTHER_NAME_CATEGORY", "PARTNER", "PARTNER_CATEGORY", "PAYCHECK", "PAYCHECK_JOURNAL",
+            "PAYMENT_CARD", "PAYMENT_CARD_TOKEN", "PAYMENT_ITEM", "PAYMENT_METHOD", "PAYROLL_ITEM",
+            "PCT_COMPLETE_PROJECT_REVENUE_RULE", "PERFORMANCE_METRIC", "PERFORMANCE_REVIEW",
+            "PERFORMANCE_REVIEW_SCHEDULE", "PERIOD_END_JOURNAL", "PHONE_CALL", "PICK_STRATEGY", "PICK_TASK",
+            "PLANNED_ORDER", "PLANNING_ITEM_CATEGORY", "PLANNING_ITEM_GROUP", "PLANNING_RULE_GROUP",
+            "PLANNING_VIEW", "PORTLET", "PRICE_BOOK", "PRICE_LEVEL", "PRICE_PLAN", "PRICING_GROUP",
+            "PROJECT_EXPENSE_TYPE", "PROJECT_IC_CHARGE_REQUEST", "PROJECT_TASK", "PROJECT_TEMPLATE",
+            "PROMOTION_CODE", "PROSPECT", "PURCHASE_CONTRACT", "PURCHASE_ORDER", "PURCHASE_REQUISITION",
+            "REALLOCATE_ITEM", "RECEIVE_INBOUND_SHIPMENT", "RESOURCE_ALLOCATION", "RESTLET",
+            "RETURN_AUTHORIZATION", "REVENUE_ARRANGEMENT", "REVENUE_COMMITMENT",
+            "REVENUE_COMMITMENT_REVERSAL", "REVENUE_PLAN", "REV_REC_SCHEDULE", "REV_REC_TEMPLATE",
+            "SALES_CHANNEL", "SALES_ORDER", "SALES_ROLE", "SALES_TAX_ITEM", "SCHEDULED_SCRIPT",
+            "SCHEDULED_SCRIPT_INSTANCE", "SCRIPT_DEPLOYMENT", "SERIALIZED_ASSEMBLY_ITEM",
+            "SERIALIZED_INVENTORY_ITEM", "SERVICE_ITEM", "SHIP_ITEM", "SOLUTION",
+            "STATISTICAL_JOURNAL_ENTRY", "STORE_PICKUP_FULFILLMENT", "SUBSCRIPTION",
+            "SUBSCRIPTION_CHANGE_ORDER", "SUBSCRIPTION_LINE", "SUBSCRIPTION_PLAN", "SUBSCRIPTION_TERM",
+            "SUBSIDIARY", "SUBSIDIARY_SETTINGS", "SUBTOTAL_ITEM", "SUITELET", "SUPPLY_CHAIN_SNAPSHOT",
+            "SUPPLY_CHAIN_SNAPSHOT_SIMULATION", "SUPPLY_CHANGE_ORDER", "SUPPLY_PLAN_DEFINITION",
+            "SUPPORT_CASE", "TASK", "TAX_ACCT", "TAX_GROUP", "TAX_PERIOD", "TAX_TYPE", "TERM", "TIME_BILL",
+            "TIME_ENTRY", "TIME_OFF_CHANGE", "TIME_OFF_PLAN", "TIME_OFF_REQUEST", "TIME_OFF_RULE",
+            "TIME_OFF_TYPE", "TIME_SHEET", "TOPIC", "TRANSFER_ORDER", "UNITS_TYPE", "UNLOCKED_TIME_PERIOD",
+            "USAGE", "USEREVENT_SCRIPT", "VENDOR", "VENDOR_BILL", "VENDOR_CATEGORY", "VENDOR_CREDIT",
+            "VENDOR_PAYMENT", "VENDOR_PREPAYMENT", "VENDOR_PREPAYMENT_APPLICATION",
+            "VENDOR_RETURN_AUTHORIZATION", "VENDOR_SUBSIDIARY_RELATIONSHIP", "WAVE", "WBS", "WEBSITE",
+            "WORKFLOW_ACTION_SCRIPT", "WORK_ORDER", "WORK_ORDER_CLOSE", "WORK_ORDER_COMPLETION",
+            "WORK_ORDER_ISSUE", "WORKPLACE", "ZONE"
+          ]
+        }
+      }
+    },
+    "N/recordContext": {
+      "side": "both",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/redirect": {
+      "side": "server",
+      "complete": true,
+      "note": "Works only in UI-triggered server contexts (Suitelets, beforeLoad and synchronous afterSubmit user events, some workflow actions). The tool checks side only.",
+      "methods": [
+        "redirect", "toRecord", "toRecordTransform", "toSavedSearch", "toSavedSearchResult", "toSearch",
+        "toSearchResult", "toSuitelet", "toTaskLink"
+      ],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/render": {
+      "side": "server",
+      "complete": false,
+      "note": "Marked partial.",
+      "methods": [
+        "bom", "create", "mergeEmail", "packingSlip", "pickingTicket", "statement", "transaction",
+        "xmlToPdf"
+      ],
+      "properties": [],
+      "objects": ["EmailMergeResult", "TemplateRenderer"],
+      "promise": [],
+      "returns": {
+        "create": "render.TemplateRenderer"
+      },
+      "enums": {
+        "DataSource": {
+          "complete": true,
+          "values": ["JSON", "OBJECT", "XML_DOC", "XML_STRING"]
+        },
+        "PrintMode": {
+          "complete": true,
+          "values": ["DEFAULT", "HTML", "PDF"]
+        }
+      }
+    },
+    "N/runtime": {
+      "side": "both",
+      "complete": true,
+      "methods": ["getCurrentScript", "getCurrentSession", "getCurrentUser", "isFeatureInEffect", "isNextActive"],
+      "properties": ["accountId", "country", "envType", "executionContext", "processorCount", "queueCount", "version"],
+      "objects": ["Script", "Session", "User"],
+      "promise": [],
+      "returns": {
+        "getCurrentScript": "runtime.Script",
+        "getCurrentSession": "runtime.Session",
+        "getCurrentUser": "runtime.User"
+      },
+      "enums": {
+        "ContextType": {
+          "complete": false,
+          "values": [
+            "ACTION", "ADVANCEDREVREC", "BANKCONNECTIVITY", "BANKSTATEMENTPARSER", "BUNDLE_INSTALLATION",
+            "CLIENT", "CONSOLRATEADJUSTOR", "CSV_IMPORT", "CUSTOMGLLINES", "CUSTOM_MASSUPDATE",
+            "DATASETBUILDER", "DEBUGGER", "EMAIL_CAPTURE", "FICONNECTIVITY", "FIPARSER", "MAP_REDUCE",
+            "NONE", "OCRPLUGIN", "PAYMENTGATEWAY", "PAYMENTPOSTBACK", "PLATFORMEXTENSION", "PORTLET",
+            "PROMOTIONS", "RECORDACTION", "RESTLET", "REST_WEBSERVICES", "SCHEDULED", "SDF_INSTALLATION",
+            "SHIPPING_PARTNERS", "SUITELET", "TAX_CALCULATION", "USEREVENT", "USER_INTERFACE",
+            "WEBAPPLICATION", "WEBSERVICES", "WEBSTORE", "WORKBOOKBUILDER", "WORKFLOW"
+          ]
+        },
+        "EnvType": {
+          "complete": true,
+          "values": ["BETA", "INTERNAL", "PRODUCTION", "SANDBOX"]
+        },
+        "Permission": {
+          "complete": false,
+          "values": []
+        }
+      }
+    },
+    "N/scriptTypes/restlet": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name only. Documented for RESTlet scripts.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/search": {
+      "side": "both",
+      "complete": true,
+      "methods": [
+        "create", "createColumn", "createFilter", "createSetting", "delete", "duplicates", "global",
+        "load", "lookupFields"
+      ],
+      "properties": [],
+      "objects": ["Column", "Filter", "Page", "PagedData", "PageRange", "Result", "ResultSet", "Search", "Setting"],
+      "promise": ["create", "delete", "duplicates", "global", "load", "lookupFields"],
+      "returns": {
+        "create": "search.Search",
+        "load": "search.Search"
+      },
+      "enums": {
+        "Operator": {
+          "complete": true,
+          "values": [
+            "AFTER", "ALLOF", "ANY", "ANYOF", "BEFORE", "BETWEEN", "CONTAINS", "DOESNOTCONTAIN",
+            "DOESNOTSTARTWITH", "EQUALTO", "GREATERTHAN", "GREATERTHANOREQUALTO", "HASKEYWORDS", "IS",
+            "ISEMPTY", "ISNOT", "ISNOTEMPTY", "LESSTHAN", "LESSTHANOREQUALTO", "NONEOF", "NOTAFTER",
+            "NOTALLOF", "NOTBEFORE", "NOTBETWEEN", "NOTEQUALTO", "NOTGREATERTHAN", "NOTGREATERTHANOREQUALTO",
+            "NOTLESSTHAN", "NOTLESSTHANOREQUALTO", "NOTON", "NOTONORAFTER", "NOTONORBEFORE", "NOTWITHIN",
+            "ON", "ONORAFTER", "ONORBEFORE", "STARTSWITH", "WITHIN"
+          ]
+        },
+        "Sort": {
+          "complete": true,
+          "values": ["ASC", "DESC", "NONE"]
+        },
+        "Summary": {
+          "complete": true,
+          "values": ["GROUP", "COUNT", "SUM", "AVG", "MIN", "MAX"]
+        },
+        "Type": {
+          "complete": false,
+          "values": [
+            "ACCOUNT", "ACCOUNTING_BOOK", "ACCOUNTING_CONTEXT", "ACCOUNTING_PERIOD", "ACTIVITY",
+            "ADV_INTER_COMPANY_JOURNAL_ENTRY", "AGGR_FIN_DAT", "ALLOC_RECOMMENDATION_DEMAND",
+            "ALLOC_RECOMMENDATION_DETAIL", "AMORTIZATION_SCHEDULE", "AMORTIZATION_TEMPLATE",
+            "ASSEMBLY_BUILD", "ASSEMBLY_ITEM", "ASSEMBLY_UNBUILD", "AUTHENTICATE_DEVICE_INPUT",
+            "BALANCE_TRX_BY_SEGMENTS", "BALANCING_DETAIL", "BALANCING_RESULT", "BALANCING_TRANSACTION",
+            "BILLING_ACCOUNT", "BILLING_ACCOUNT_BILL_CYCLE", "BILLING_ACCOUNT_BILL_REQUEST", "BILLING_CLASS",
+            "BILLING_RATE_CARD", "BILLING_REVENUE_EVENT", "BILLING_SCHEDULE", "BIN", "BIN_ITEM_BALANCE",
+            "BIN_TRANSFER", "BIN_WORKSHEET", "BLANKET_PURCHASE_ORDER", "BOM", "BOM_REVISION", "BONUS",
+            "BONUS_TYPE", "BUDGET_EXCHANGE_RATE", "BULK_OWNERSHIP_TRANSFER", "BUNDLE_INSTALLATION_SCRIPT",
+            "CALENDAR_EVENT", "CAMPAIGN", "CARDHOLDER_AUTHENTICATION", "CARDHOLDER_AUTHENTICATION_EVENT",
+            "CASH_REFUND", "CASH_SALE", "CHALLENGE_SHOPPER_INPUT", "CHARGE", "CHARGE_RULE", "CHECK",
+            "CLASSIFICATION", "CLIENT_SCRIPT", "CMS_CONTENT", "CMS_CONTENT_TYPE", "CMS_PAGE",
+            "COM_SEARCH_BOOST", "COM_SEARCH_BOOST_TYPE", "COM_SEARCH_GROUP_SYN", "COM_SEARCH_ONE_WAY_SYN",
+            "COMM_AN_SESSION", "COMMERCE_CATEGORY", "COMMERCE_SEARCH_ACTIVITY_DATA", "COMPETITOR",
+            "CONSOLIDATED_EXCHANGE_RATE", "CONTACT", "CONTACT_CATEGORY", "CONTACT_ROLE", "COST_CATEGORY",
+            "COUPON_CODE", "CREDIT_CARD_CHARGE", "CREDIT_CARD_REFUND", "CREDIT_MEMO", "CURRENCY",
+            "CURRENCY_EXCHANGE_RATE", "CUSTOMER", "CUSTOMER_CATEGORY", "CUSTOMER_DEPOSIT",
+            "CUSTOMER_MESSAGE", "CUSTOMER_PAYMENT", "CUSTOMER_PAYMENT_AUTHORIZATION", "CUSTOMER_REFUND",
+            "CUSTOMER_STATUS", "CUSTOMER_SUBSIDIARY_RELATIONSHIP", "CUSTOM_PURCHASE", "CUSTOM_RECORD",
+            "CUSTOM_SALE", "CUSTOM_TRANSACTION", "DELETED_RECORD", "DEPARTMENT", "DEPOSIT",
+            "DEPOSIT_APPLICATION", "DESCRIPTION_ITEM", "DISCOUNT_ITEM", "DOWNLOAD_ITEM", "EMAIL_TEMPLATE",
+            "EMPLOYEE", "EMPLOYEE_CHANGE_REQUEST", "EMPLOYEE_CHANGE_REQUEST_TYPE", "EMPLOYEE_CHANGE_TYPE",
+            "EMPLOYEE_PAYROLL_ITEM", "EMPLOYEE_STATUS", "EMPLOYEE_TYPE", "END_TO_END_TIME", "ENTITY",
+            "ENTITY_ACCOUNT_MAPPING", "ESTIMATE", "EXPENSE_AMORTIZATION_EVENT",
+            "EXPENSE_AMORT_PLAN_AND_SCHEDULE", "EXPENSE_CATEGORY", "EXPENSE_PLAN", "EXPENSE_REPORT",
+            "EXPENSE_REPORT_POLICY", "FAIR_VALUE_PRICE", "FINANCIAL_INSTITUTION",
+            "FIXED_AMOUNT_PROJECT_REVENUE_RULE", "FOLDER", "FULFILLMENT_REQUEST", "GATEWAY_NOTIFICATION",
+            "GENERIC_RESOURCE", "GIFT_CERTIFICATE", "GIFT_CERTIFICATE_ITEM", "GLOBAL_ACCOUNT_MAPPING",
+            "GLOBAL_INVENTORY_RELATIONSHIP", "GL_LINES_AUDIT_LOG", "GL_NUMBERING_SEQUENCE", "GOAL",
+            "IMPORTED_EMPLOYEE_EXPENSE", "INBOUND_SHIPMENT", "INSTALLMENT", "INTER_COMPANY_JOURNAL_ENTRY",
+            "INTER_COMPANY_TRANSFER_ORDER", "INVENTORY_ADJUSTMENT", "INVENTORY_BALANCE",
+            "INVENTORY_COST_REVALUATION", "INVENTORY_COUNT", "INVENTORY_DEMAND", "INVENTORY_DETAIL",
+            "INVENTORY_ITEM", "INVENTORY_NUMBER", "INVENTORY_NUMBER_BIN", "INVENTORY_NUMBER_ITEM",
+            "INVENTORY_STATUS", "INVENTORY_STATUS_CHANGE", "INVENTORY_STATUS_LOCATION", "INVENTORY_TRANSFER",
+            "INVOICE", "INVOICE_GROUP", "INVT_NUMBER_ITEM_BALANCE", "ISSUE", "ITEM", "ITEM_ACCOUNT_MAPPING",
+            "ITEM_BIN_NUMBER", "ITEM_COLLECTION", "ITEM_COLLECTION_ITEM_MAP", "ITEM_DEMAND_PLAN",
+            "ITEM_FULFILLMENT", "ITEM_GROUP", "ITEM_LOCATION_CONFIGURATION", "ITEM_PROCESS_FAMILY",
+            "ITEM_PROCESS_GROUP", "ITEM_RECEIPT", "ITEM_REVISION", "ITEM_SUPPLY_PLAN", "JOB", "JOB_STATUS",
+            "JOB_TYPE", "JOURNAL_ENTRY", "KIT_ITEM", "LABOR_BASED_PROJECT_REVENUE_RULE", "LABOR_CATEGORY",
+            "LABOR_COST_CARD", "LABOR_COST_CARD_ITEM", "LABOR_COST_CARD_SEGMENT", "LABOR_COST_ELEMENT",
+            "LEAD", "LOCATION", "LOT_NUMBERED_ASSEMBLY_ITEM", "LOT_NUMBERED_INVENTORY_ITEM",
+            "MANUFACTURING_COST_TEMPLATE", "MANUFACTURING_OPERATION_TASK", "MANUFACTURING_ROUTING",
+            "MAP_REDUCE_SCRIPT", "MARKUP_ITEM", "MASSUPDATE_SCRIPT", "MEM_DOC",
+            "MERCHANDISE_HIERARCHY_LEVEL", "MERCHANDISE_HIERARCHY_NODE", "MERCHANDISE_HIERARCHY_VERSION",
+            "MESSAGE", "MFG_PLANNED_TIME", "NEXUS", "NON_INVENTORY_ITEM", "NOTE", "NOTE_TYPE", "OPPORTUNITY",
+            "ORDER_RESERVATION", "ORDER_TYPE", "OTHER_CHARGE_ITEM", "OTHER_NAME", "OTHER_NAME_CATEGORY",
+            "PARTNER", "PARTNER_CATEGORY", "PAYCHECK", "PAYCHECK_JOURNAL", "PAYMENT_EVENT",
+            "PAYMENT_INSTRUMENT", "PAYMENT_ITEM", "PAYMENT_METHOD", "PAYMENT_OPTION",
+            "PAYMENT_RESULT_PREVIEW", "PAYROLL_SETUP", "PAYROLL_ITEM", "PCT_COMPLETE_PROJECT_REVENUE_RULE",
+            "PERFORMANCE_METRIC", "PERFORMANCE_REVIEW", "PERFORMANCE_REVIEW_SCHEDULE", "PERIOD_END_JOURNAL",
+            "PERMISSION", "PHONE_CALL", "PICK_STRATEGY", "PICK_TASK", "PLANNED_ORDER",
+            "PLANNING_ENGINE_MESSAGE", "PLANNING_ENGINE_PEGGING", "PLANNING_ENGINE_RESULT",
+            "PLANNING_ITEM_CATEGORY", "PLANNING_ITEM_GROUP", "PLANNING_REPOSITORY_ALLOCATION",
+            "PLANNING_REPOSITORY_BOM_EDGE", "PLANNING_REPOSITORY_ITEM_LOCATION",
+            "PLANNING_REPOSITORY_SOURCE", "PLANNING_RULE_GROUP", "PLANNING_VIEW", "PORTLET", "PRICE_BOOK",
+            "PRICE_LEVEL", "PRICE_PLAN", "PRICING", "PRICING_GROUP", "PROJECT_EXPENSE_TYPE",
+            "PROJECT_IC_CHARGE_REQUEST", "PROJECT_TASK", "PROJECT_TEMPLATE", "PROMISING_SETUP",
+            "PROMOTION_CODE", "PROSPECT", "PURCHASE_CONTRACT", "PURCHASE_ORDER", "PURCHASE_REQUISITION",
+            "RECENT_RECORD", "RECEIVED_VENDOR_BILL", "RES_ALLOCATION_TIME_OFF_CONFLICT",
+            "RESOURCE_ALLOCATION", "RESTLET", "RETURN_AUTHORIZATION", "REVENUE_ARRANGEMENT",
+            "REVENUE_COMMITMENT", "REVENUE_COMMITMENT_REVERSAL", "REVENUE_PLAN", "REV_REC_PLAN_AND_SCHEDULE",
+            "REV_REC_SCHEDULE", "REV_REC_TEMPLATE", "ROLE", "S_C_M_PREDICTED_RISKS",
+            "S_C_M_PREDICTION_TRAIN_HISTORY", "S_C_M_PREDICTION_TRAIN_W_Q_STATUS", "SALES_CHANNEL",
+            "SALES_ORDER", "SALES_ROLE", "SALES_TAX_ITEM", "SAVED_SEARCH", "SCHEDULED_SCRIPT",
+            "SCHEDULED_SCRIPT_INSTANCE", "SCRIPT_DEPLOYMENT", "SERIALIZED_ASSEMBLY_ITEM",
+            "SERIALIZED_INVENTORY_ITEM", "SERVICE_ITEM", "SHIP_ITEM", "SHOPPING_CART", "SOLUTION", "STATE",
+            "STATISTICAL_JOURNAL_ENTRY", "STORE_PICKUP_FULFILLMENT", "SUBSCRIPTION",
+            "SUBSCRIPTION_CHANGE_ORDER", "SUBSCRIPTION_LINE", "SUBSCRIPTION_LINE_REVISION",
+            "SUBSCRIPTION_PLAN", "SUBSCRIPTION_RENEWAL_HISTORY", "SUBSCRIPTION_TERM", "SUBSIDIARY",
+            "SUBTOTAL_ITEM", "SUITELET", "SUITE_SCRIPT_DETAIL", "SUPPLY_CHAIN_SNAPSHOT",
+            "SUPPLY_CHAIN_SNAPSHOT_DETAILS", "SUPPLY_CHANGE_ORDER", "SUPPLY_PLAN_DEFINITION", "SUPPORT_CASE",
+            "SYSTEM_NOTE", "TASK", "TAX_DETAIL", "TAX_GROUP", "TAX_PERIOD", "TAX_TYPE", "TERM",
+            "TIMESHEET_APPROVAL", "TIME_APPROVAL", "TIME_BILL", "TIME_ENTRY", "TIME_OFF_CHANGE",
+            "TIME_OFF_PLAN", "TIME_OFF_REQUEST", "TIME_OFF_RULE", "TIME_OFF_TYPE", "TIME_SHEET", "TOPIC",
+            "TRANSACTION", "TRANSFER_ORDER", "UBER", "UNITS_TYPE", "UNLOCKED_TIME_PERIOD", "USAGE",
+            "USEREVENT_SCRIPT", "VENDOR", "VENDOR_BILL", "VENDOR_CATEGORY", "VENDOR_CREDIT",
+            "VENDOR_PAYMENT", "VENDOR_PREPAYMENT", "VENDOR_PREPAYMENT_APPLICATION",
+            "VENDOR_RETURN_AUTHORIZATION", "VENDOR_SUBSIDIARY_RELATIONSHIP", "WAVE", "WBS", "WEBSITE",
+            "WORKFLOW_ACTION_SCRIPT", "WORK_ORDER", "WORK_ORDER_CLOSE", "WORK_ORDER_COMPLETION",
+            "WORK_ORDER_ISSUE", "WORKPLACE", "ZONE"
+          ]
+        }
+      }
+    },
+    "N/sftp": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/sso": {
+      "side": "verify",
+      "complete": false,
+      "note": "Module name only.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {},
+      "deprecated": "The modules table states that SuiteSignOn support ended with NetSuite 2025.1 and this module is no longer supported."
+    },
+    "N/suiteAppInfo": {
+      "side": "both",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/task": {
+      "side": "server",
+      "complete": false,
+      "note": "Marked partial because this module gains task types often.",
+      "methods": ["checkStatus", "create"],
+      "properties": [],
+      "objects": [
+        "CsvImportTask", "CsvImportTaskStatus", "DocumentCaptureTask", "DocumentCaptureTaskStatus",
+        "EntityDeduplicationTask", "EntityDeduplicationTaskStatus", "MapReduceScriptTask",
+        "MapReduceScriptTaskStatus", "QueryTask", "QueryTaskStatus", "RecordActionTask",
+        "RecordActionTaskStatus", "ScheduledScriptTask", "ScheduledScriptTaskStatus", "SearchTask",
+        "SearchTaskStatus", "SuiteQLTask", "SuiteQLTaskStatus", "WorkflowTriggerTask",
+        "WorkflowTriggerTaskStatus"
+      ],
+      "promise": [],
+      "returns": {},
+      "enums": {
+        "ActionCondition": {
+          "complete": false,
+          "values": []
+        },
+        "DedupeEntityType": {
+          "complete": false,
+          "values": []
+        },
+        "DedupeMode": {
+          "complete": false,
+          "values": []
+        },
+        "MapReduceStage": {
+          "complete": false,
+          "values": []
+        },
+        "MasterSelectionMode": {
+          "complete": false,
+          "values": []
+        },
+        "TaskStatus": {
+          "complete": true,
+          "values": ["COMPLETE", "FAILED", "PENDING", "PROCESSING"]
+        },
+        "TaskType": {
+          "complete": true,
+          "values": [
+            "CSV_IMPORT", "DOCUMENT_CAPTURE", "ENTITY_DEDUPLICATION", "MAP_REDUCE", "QUERY", "RECORD_ACTION",
+            "SCHEDULED_SCRIPT", "SEARCH", "SUITE_QL", "WORKFLOW_TRIGGER"
+          ]
+        }
+      }
+    },
+    "N/task/accounting/recognition": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/transaction": {
+      "side": "both",
+      "complete": true,
+      "methods": ["void"],
+      "properties": [],
+      "objects": [],
+      "promise": ["void"],
+      "returns": {},
+      "enums": {
+        "Type": {
+          "complete": false,
+          "values": []
+        }
+      }
+    },
+    "N/translation": {
+      "side": "both",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/ui/dialog": {
+      "side": "client",
+      "complete": true,
+      "methods": ["alert", "confirm", "create"],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/ui/message": {
+      "side": "verify",
+      "complete": true,
+      "note": "The module page lists its members as client scripts. Side is left as verify because server scripts commonly load it for message.Type when calling Form.addPageInitMessage.",
+      "methods": ["create"],
+      "properties": [],
+      "objects": ["Message"],
+      "promise": [],
+      "returns": {},
+      "enums": {
+        "Type": {
+          "complete": true,
+          "values": ["CONFIRMATION", "INFORMATION", "WARNING", "ERROR"]
+        }
+      }
+    },
+    "N/ui/serverWidget": {
+      "side": "server",
+      "complete": true,
+      "note": "Documented for Suitelets and beforeLoad user events.",
+      "methods": ["createAssistant", "createForm", "createList"],
+      "properties": [],
+      "objects": [
+        "Assistant", "AssistantStep", "Button", "Field", "FieldGroup", "Form", "List", "ListColumn",
+        "Sublist", "Tab"
+      ],
+      "promise": [],
+      "returns": {
+        "createForm": "serverWidget.Form"
+      },
+      "enums": {
+        "AssistantSubmitAction": {
+          "complete": false,
+          "values": []
+        },
+        "FieldBreakType": {
+          "complete": true,
+          "values": ["NONE", "STARTCOL", "STARTROW"]
+        },
+        "FieldDisplayType": {
+          "complete": true,
+          "values": ["DISABLED", "ENTRY", "HIDDEN", "INLINE", "NODISPLAY", "NORMAL", "READONLY"]
+        },
+        "FieldLayoutType": {
+          "complete": true,
+          "values": ["STARTROW", "MIDROW", "ENDROW", "OUTSIDE", "OUTSIDEBELOW", "OUTSIDEABOVE", "NORMAL"]
+        },
+        "FieldType": {
+          "complete": true,
+          "values": [
+            "CHECKBOX", "CURRENCY", "DATE", "DATETIME", "DATETIMETZ", "EMAIL", "FILE", "FLOAT", "HELP",
+            "INLINEHTML", "INTEGER", "IMAGE", "LABEL", "LONGTEXT", "MULTISELECT", "PASSWORD", "PERCENT",
+            "PHONE", "SELECT", "RADIO", "RICHTEXT", "TEXT", "TEXTAREA", "TIMEOFDAY", "URL"
+          ]
+        },
+        "FormPageLinkType": {
+          "complete": false,
+          "values": []
+        },
+        "LayoutJustification": {
+          "complete": false,
+          "values": []
+        },
+        "ListStyle": {
+          "complete": false,
+          "values": []
+        },
+        "SublistDisplayType": {
+          "complete": false,
+          "values": ["HIDDEN", "NODISPLAY", "NORMAL"]
+        },
+        "SublistType": {
+          "complete": true,
+          "values": ["INLINEEDITOR", "EDITOR", "LIST", "STATICLIST"]
+        }
+      }
+    },
+    "N/url": {
+      "side": "both",
+      "complete": true,
+      "methods": ["format", "resolveDomain", "resolveRecord", "resolveScript", "resolveTaskLink"],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {
+        "HostType": {
+          "complete": true,
+          "values": ["APPLICATION", "CUSTOMER_CENTER", "FORM", "RESTLET", "SUITETALK"]
+        }
+      }
+    },
+    "N/util": {
+      "side": "both",
+      "complete": false,
+      "note": "Marked partial: the member table read for this catalog may not list every utility method.",
+      "methods": [
+        "each", "extend", "isArray", "isAsyncFunction", "isBoolean", "isDate", "isFunction", "isNumber",
+        "isObject", "isRegExp", "isString"
+      ],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/workbook": {
+      "side": "server",
+      "complete": false,
+      "note": "Module name and side only. Members are not cataloged.",
+      "methods": [],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/workflow": {
+      "side": "server",
+      "complete": true,
+      "methods": ["initiate", "trigger"],
+      "properties": [],
+      "objects": [],
+      "promise": [],
+      "returns": {},
+      "enums": {}
+    },
+    "N/xml": {
+      "side": "both",
+      "complete": true,
+      "note": "xml.validate is documented as server only. Parser and XPath are used through their own methods (Parser.fromString, Parser.toString, XPath.select), which the tool does not check.",
+      "methods": ["escape", "validate"],
+      "properties": [],
+      "objects": ["Attr", "Document", "Element", "Node", "Parser", "XPath"],
+      "promise": [],
+      "returns": {},
+      "enums": {
+        "NodeType": {
+          "complete": false,
+          "values": []
+        }
+      }
+    }
+  },
+  "objects": {
+    "record.Record": {
+      "complete": true,
+      "methods": [
+        "cancelLine", "commitLine", "executeMacro", "findMatrixSublistLineWithValue",
+        "findSublistLineWithValue", "getCurrentMatrixSublistValue", "getCurrentSublistField",
+        "getCurrentSublistIndex", "getCurrentSublistSubrecord", "getCurrentSublistText",
+        "getCurrentSublistValue", "getField", "getFields", "getLineCount", "getMacro", "getMacros",
+        "getMatrixHeaderCount", "getMatrixHeaderField", "getMatrixHeaderValue", "getMatrixSublistField",
+        "getMatrixSublistValue", "getSublist", "getSublists", "getSublistField", "getSublistFields",
+        "getSublistSubrecord", "getSublistText", "getSublistValue", "getSubrecord", "getText",
+        "getValue", "hasCurrentSublistSubrecord", "hasSublistSubrecord", "hasSubrecord", "insertLine",
+        "moveLine", "removeCurrentSublistSubrecord", "removeLine", "removeSublistSubrecord",
+        "removeSubrecord", "save", "selectLine", "selectNewLine", "setCurrentMatrixSublistValue", "setCurrentSublistText",
+        "setCurrentSublistValue", "setMatrixHeaderValue", "setMatrixSublistValue", "setSublistText",
+        "setSublistValue", "setText", "setValue"
+      ],
+      "properties": ["id", "isDynamic", "type"],
+      "promise": ["save"],
+      "returns": {
+        "cancelLine": "record.Record",
+        "commitLine": "record.Record",
+        "insertLine": "record.Record",
+        "removeCurrentSublistSubrecord": "record.Record",
+        "removeLine": "record.Record",
+        "removeSublistSubrecord": "record.Record",
+        "removeSubrecord": "record.Record",
+        "selectLine": "record.Record",
+        "selectNewLine": "record.Record",
+        "setCurrentMatrixSublistValue": "record.Record",
+        "setCurrentSublistText": "record.Record",
+        "setCurrentSublistValue": "record.Record",
+        "setMatrixHeaderValue": "record.Record",
+        "setMatrixSublistValue": "record.Record",
+        "setSublistText": "record.Record",
+        "setSublistValue": "record.Record",
+        "setText": "record.Record",
+        "setValue": "record.Record",
+        "getCurrentSublistSubrecord": "record.Record",
+        "getSublistSubrecord": "record.Record",
+        "getSubrecord": "record.Record"
+      }
+    },
+    "currentRecord.CurrentRecord": {
+      "complete": true,
+      "methods": [
+        "cancelLine", "commitLine", "findMatrixSublistLineWithValue", "findSublistLineWithValue",
+        "getCurrentMatrixSublistValue", "getCurrentSublistIndex", "getCurrentSublistSubrecord",
+        "getCurrentSublistText", "getCurrentSublistValue", "getField", "getLineCount",
+        "getMatrixHeaderCount", "getMatrixHeaderField", "getMatrixHeaderValue", "getMatrixSublistField",
+        "getMatrixSublistValue", "getSublist", "getSublistField", "getSublistText", "getSublistValue",
+        "getSubrecord", "getText", "getValue", "hasCurrentSublistSubrecord", "hasSublistSubrecord",
+        "hasSubrecord", "insertLine", "removeCurrentSublistSubrecord", "removeLine", "removeSubrecord",
+        "selectLine", "selectNewLine", "setCurrentMatrixSublistValue", "setCurrentSublistText",
+        "setCurrentSublistValue", "setMatrixHeaderValue", "setMatrixSublistValue", "setText", "setValue"
+      ],
+      "properties": ["id", "isDynamic", "type"],
+      "promise": [],
+      "returns": {}
+    },
+    "search.Search": {
+      "complete": true,
+      "methods": ["run", "runPaged", "save"],
+      "properties": [
+        "columns", "filterExpression", "filters", "id", "isPublic", "packageId", "searchId",
+        "searchType", "settings", "title"
+      ],
+      "promise": ["runPaged", "save"],
+      "returns": {
+        "run": "search.ResultSet",
+        "runPaged": "search.PagedData"
+      }
+    },
+    "search.ResultSet": {
+      "complete": true,
+      "methods": ["each", "getRange"],
+      "properties": ["columns"],
+      "promise": ["each", "getRange"],
+      "returns": {}
+    },
+    "search.PagedData": {
+      "complete": true,
+      "methods": ["fetch"],
+      "properties": ["count", "pageRanges", "pageSize", "searchDefinition"],
+      "promise": ["fetch"],
+      "returns": {
+        "fetch": "search.Page"
+      }
+    },
+    "search.Page": {
+      "complete": true,
+      "methods": ["next", "prev"],
+      "properties": ["data", "isFirst", "isLast", "pagedData", "pageRange"],
+      "promise": ["next", "prev"],
+      "returns": {}
+    },
+    "runtime.Script": {
+      "complete": true,
+      "methods": ["getParameter", "getRemainingUsage"],
+      "properties": ["apiVersion", "bundleIds", "deploymentId", "id", "logLevel", "percentComplete"],
+      "promise": [],
+      "returns": {}
+    },
+    "runtime.Session": {
+      "complete": true,
+      "methods": ["get", "set"],
+      "properties": [],
+      "promise": [],
+      "returns": {}
+    },
+    "runtime.User": {
+      "complete": true,
+      "methods": ["getPermission", "getPreference"],
+      "properties": [
+        "contact", "department", "email", "id", "location", "name", "role", "roleCenter", "roleId",
+        "subsidiary"
+      ],
+      "promise": [],
+      "returns": {}
+    },
+    "file.File": {
+      "complete": true,
+      "methods": ["appendLine", "getContents", "getReader", "getSegments", "resetStream", "save"],
+      "properties": [
+        "description", "encoding", "fileType", "folder", "id", "isInactive", "isOnline", "isText",
+        "lines", "name", "path", "size", "url"
+      ],
+      "promise": [],
+      "returns": {}
+    },
+    "cache.Cache": {
+      "complete": true,
+      "methods": ["get", "put", "remove"],
+      "properties": ["name", "scope"],
+      "promise": [],
+      "returns": {}
+    },
+    "http.ClientResponse": {
+      "complete": true,
+      "methods": [],
+      "properties": ["body", "code", "headers"],
+      "promise": [],
+      "returns": {}
+    },
+    "render.TemplateRenderer": {
+      "complete": true,
+      "methods": [
+        "addCustomDataSource", "addQuery", "addRecord", "addSearchResults", "renderAsPdf",
+        "renderAsString", "renderPdfToResponse", "renderToResponse", "setTemplateById",
+        "setTemplateByScriptId"
+      ],
+      "properties": ["templateContent"],
+      "promise": [],
+      "returns": {}
+    },
+    "serverWidget.Form": {
+      "complete": true,
+      "methods": [
+        "addButton", "addCredentialField", "addField", "addFieldGroup", "addPageInitMessage",
+        "addPageLink", "addResetButton", "addSecretKeyField", "addSublist", "addSubmitButton",
+        "addSubtab", "addTab", "getButton", "getField", "getSublist", "getSubtab", "getTab", "getTabs",
+        "insertField", "insertSublist", "insertSubtab", "insertTab", "removeButton",
+        "updateDefaultValues"
+      ],
+      "properties": ["clientScriptFileId", "clientScriptModulePath", "title"],
+      "promise": [],
+      "returns": {}
+    }
+  }
+}

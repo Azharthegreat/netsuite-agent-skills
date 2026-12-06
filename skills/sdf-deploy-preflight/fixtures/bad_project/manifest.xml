@@ -1,0 +1,8 @@
+<manifest projecttype="ACCOUNTCUSTOMIZATION">
+  <projectname>example_project</projectname>
+  <frameworkversion>1.0</frameworkversion>
+  <dependencies>
+    
+    <files><file>SuiteScripts/shared/no_slash.js</file><file>/SuiteScripts/shared/lib_in_account.js</file></files>
+  </dependencies>
+</manifest>

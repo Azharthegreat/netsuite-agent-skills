@@ -1,0 +1,4 @@
+Script,Title,Details
+Example Sync,Run info,started batch 4
+Example Sync,Failure,SSS_TIME_LIMIT_EXCEEDED while saving
+Example Sync,Failure,Error: could not save record 884

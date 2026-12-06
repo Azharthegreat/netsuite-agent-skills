@@ -1,0 +1,547 @@
+{
+  "tool": "ss_check",
+  "tool_version": "1.1.0",
+  "catalog": {
+    "release": "NetSuite 2026.2",
+    "checked_date": "2026-11-13",
+    "catalog_version": "1.0.1",
+    "rules_version": "1.1.0",
+    "modules": 55,
+    "complete_modules": 24
+  },
+  "scanned_path": "fixtures/agent_written",
+  "sdf_project": "src",
+  "summary": {
+    "script_files": 1,
+    "sdf_object_files": 1,
+    "skipped_files": 0,
+    "unchecked_files": 0,
+    "invalid": 11,
+    "unverified": 1,
+    "warnings": 0,
+    "valid_items": 17,
+    "exit_code": 2
+  },
+  "files": [
+    {
+      "path": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+      "file_type": "script",
+      "api_version": "2.0",
+      "script_type": "UserEventScript",
+      "module_scope": "SameAccount",
+      "role": "entry point script",
+      "inventory": [
+        {
+          "kind": "annotation",
+          "name": "@NApiVersion 2.0",
+          "lines": [
+            4
+          ],
+          "status": "valid",
+          "detail": ""
+        },
+        {
+          "kind": "annotation",
+          "name": "@NScriptType UserEventScript",
+          "lines": [
+            5
+          ],
+          "status": "valid",
+          "detail": ""
+        },
+        {
+          "kind": "annotation",
+          "name": "@NModuleScope SameAccount",
+          "lines": [
+            6
+          ],
+          "status": "valid",
+          "detail": ""
+        },
+        {
+          "kind": "define",
+          "name": "3 dependencies, 2 parameters",
+          "lines": [
+            8
+          ],
+          "status": "invalid",
+          "detail": "",
+          "rules": [
+            "ST009"
+          ]
+        },
+        {
+          "kind": "module",
+          "name": "N/currentRecord",
+          "lines": [
+            8
+          ],
+          "status": "invalid",
+          "detail": "alias (no parameter), side client, complete",
+          "rules": [
+            "ST004"
+          ]
+        },
+        {
+          "kind": "module",
+          "name": "N/record",
+          "lines": [
+            8
+          ],
+          "status": "valid",
+          "detail": "alias record, side both, complete"
+        },
+        {
+          "kind": "module",
+          "name": "N/search",
+          "lines": [
+            8
+          ],
+          "status": "valid",
+          "detail": "alias search, side both, complete"
+        },
+        {
+          "kind": "member",
+          "name": "record.load",
+          "lines": [
+            11
+          ],
+          "status": "valid",
+          "detail": "N/record"
+        },
+        {
+          "kind": "member",
+          "name": "record.loadRecord",
+          "lines": [
+            16
+          ],
+          "status": "invalid",
+          "detail": "",
+          "rules": [
+            "ST002"
+          ]
+        },
+        {
+          "kind": "member",
+          "name": "search.create",
+          "lines": [
+            21
+          ],
+          "status": "valid",
+          "detail": "N/search"
+        },
+        {
+          "kind": "enum",
+          "name": "record.Type.SALESORDER",
+          "lines": [
+            12
+          ],
+          "status": "invalid",
+          "detail": "",
+          "rules": [
+            "ST003"
+          ]
+        },
+        {
+          "kind": "enum",
+          "name": "record.Type.CUSTOMER",
+          "lines": [
+            17
+          ],
+          "status": "valid",
+          "detail": "N/record"
+        },
+        {
+          "kind": "enum",
+          "name": "search.Type.CUSTOMER",
+          "lines": [
+            22
+          ],
+          "status": "valid",
+          "detail": "N/search"
+        },
+        {
+          "kind": "enum",
+          "name": "search.Operator.EQUALS",
+          "lines": [
+            23
+          ],
+          "status": "invalid",
+          "detail": "",
+          "rules": [
+            "ST003"
+          ]
+        },
+        {
+          "kind": "object member",
+          "name": "context.newRecord.id",
+          "lines": [
+            13
+          ],
+          "status": "valid",
+          "detail": "record.Record"
+        },
+        {
+          "kind": "object member",
+          "name": "order.getValue",
+          "lines": [
+            18
+          ],
+          "status": "valid",
+          "detail": "record.Record"
+        },
+        {
+          "kind": "object member",
+          "name": "search.create().run",
+          "lines": [
+            25
+          ],
+          "status": "valid",
+          "detail": "search.Search"
+        },
+        {
+          "kind": "object member",
+          "name": "search.create().run().getRange",
+          "lines": [
+            25
+          ],
+          "status": "valid",
+          "detail": "search.ResultSet"
+        },
+        {
+          "kind": "object member",
+          "name": "order.getSublistLineCount",
+          "lines": [
+            27
+          ],
+          "status": "unverified",
+          "detail": "",
+          "rules": [
+            "ST010"
+          ]
+        },
+        {
+          "kind": "object member",
+          "name": "order.setFieldValue",
+          "lines": [
+            28
+          ],
+          "status": "invalid",
+          "detail": "",
+          "rules": [
+            "ST010"
+          ]
+        },
+        {
+          "kind": "object member",
+          "name": "order.save",
+          "lines": [
+            29
+          ],
+          "status": "valid",
+          "detail": "record.Record"
+        },
+        {
+          "kind": "entry point",
+          "name": "(none for UserEventScript)",
+          "lines": [
+            35
+          ],
+          "status": "invalid",
+          "detail": "",
+          "rules": [
+            "ST005"
+          ]
+        },
+        {
+          "kind": "entry point",
+          "name": "beforeSave",
+          "lines": [
+            36
+          ],
+          "status": "invalid",
+          "detail": "",
+          "rules": [
+            "ST005"
+          ]
+        },
+        {
+          "kind": "syntax",
+          "name": "arrow function",
+          "lines": [
+            8,
+            10
+          ],
+          "status": "invalid",
+          "detail": "",
+          "rules": [
+            "ST008"
+          ]
+        },
+        {
+          "kind": "syntax",
+          "name": "const declaration",
+          "lines": [
+            10,
+            11,
+            16,
+            21
+          ],
+          "status": "invalid",
+          "detail": "",
+          "rules": [
+            "ST008"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST004",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "module",
+          "name": "N/currentRecord",
+          "line": 8,
+          "lines": [
+            8
+          ],
+          "message": "N/currentRecord is a client-only module, and a UserEventScript runs on the server. The module is not available there.",
+          "suggestion": null,
+          "advice": "use the record from the entry point context, or N/record"
+        },
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST008",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "syntax",
+          "name": "arrow function",
+          "line": 8,
+          "lines": [
+            8,
+            10
+          ],
+          "message": "SuiteScript 2.1 syntax in a file annotated @NApiVersion 2.0. Server scripts on 2.0 are documented as ECMAScript 5.1.",
+          "suggestion": null,
+          "advice": "change the annotation to @NApiVersion 2.1. Rewriting in ES5.1 keeps the file on 2.0, which NetSuite plans to retire (verify the date in the current help)"
+        },
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST009",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "define",
+          "name": "3 dependencies, 2 parameters",
+          "line": 8,
+          "lines": [
+            8
+          ],
+          "message": "Fewer callback parameters than dependencies, and the code uses 'currentRecord', which is never bound to N/currentRecord.",
+          "suggestion": null,
+          "advice": "add the missing parameter in the same position as its dependency, or remove the dependency and the code that uses it"
+        },
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST008",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "syntax",
+          "name": "const declaration",
+          "line": 10,
+          "lines": [
+            10,
+            11,
+            16,
+            21
+          ],
+          "message": "SuiteScript 2.1 syntax in a file annotated @NApiVersion 2.0. Server scripts on 2.0 are documented as ECMAScript 5.1.",
+          "suggestion": null,
+          "advice": "change the annotation to @NApiVersion 2.1. Rewriting in ES5.1 keeps the file on 2.0, which NetSuite plans to retire (verify the date in the current help)"
+        },
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST003",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "enum",
+          "name": "record.Type.SALESORDER",
+          "line": 12,
+          "lines": [
+            12
+          ],
+          "message": "N/record.Type has no value 'SALESORDER'. The catalog (NetSuite 2026.2) lists SALES_ORDER, which differs only by underscores or letter case.",
+          "suggestion": "record.Type.SALES_ORDER",
+          "advice": null
+        },
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST002",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "member",
+          "name": "record.loadRecord",
+          "line": 16,
+          "lines": [
+            16
+          ],
+          "message": "N/record has no member named 'loadRecord' in the catalog (NetSuite 2026.2).",
+          "suggestion": "record.load",
+          "advice": null
+        },
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST003",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "enum",
+          "name": "search.Operator.EQUALS",
+          "line": 23,
+          "lines": [
+            23
+          ],
+          "message": "N/search.Operator has no value 'EQUALS' in the catalog (NetSuite 2026.2).",
+          "suggestion": "search.Operator.EQUALTO or search.Operator.IS",
+          "advice": null
+        },
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST010",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "object member",
+          "name": "order.setFieldValue",
+          "line": 28,
+          "lines": [
+            28
+          ],
+          "message": "'setFieldValue' is a SuiteScript 1.0 style name. A 2.x Record has no such member. Check the argument shape after renaming, because 2.x methods take an options object.",
+          "suggestion": "order.setValue",
+          "advice": null
+        },
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST005",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "entry point",
+          "name": "(none for UserEventScript)",
+          "line": 35,
+          "lines": [
+            35
+          ],
+          "message": "The returned object has no entry point that UserEventScript allows. Allowed: beforeLoad, beforeSubmit, afterSubmit.",
+          "suggestion": null,
+          "advice": null
+        },
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST005",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "entry point",
+          "name": "beforeSave",
+          "line": 36,
+          "lines": [
+            36
+          ],
+          "message": "'beforeSave' is not an entry point of UserEventScript. Allowed: beforeLoad, beforeSubmit, afterSubmit.",
+          "suggestion": "beforeSubmit",
+          "advice": null
+        },
+        {
+          "file": "src/FileCabinet/SuiteScripts/ue_set_memo.js",
+          "rule": "ST010",
+          "status": "unverified",
+          "severity": "lookup",
+          "kind": "object member",
+          "name": "order.getSublistLineCount",
+          "line": 27,
+          "lines": [
+            27
+          ],
+          "message": "'getSublistLineCount' is not in the catalog member list for record.Record. Look it up before keeping it.",
+          "suggestion": "Record.getLineCount or Record.getSublistText",
+          "advice": null
+        }
+      ]
+    },
+    {
+      "path": "src/Objects/customscript_ue_set_memo.xml",
+      "file_type": "sdf object",
+      "api_version": null,
+      "script_type": "usereventscript",
+      "module_scope": null,
+      "role": "SDF script object",
+      "inventory": [
+        {
+          "kind": "sdf",
+          "name": "scriptid customscript_ue_set_memo",
+          "lines": [
+            1
+          ],
+          "status": "valid",
+          "detail": ""
+        },
+        {
+          "kind": "sdf",
+          "name": "scriptid customdeploy_ue_set_memo",
+          "lines": [
+            6
+          ],
+          "status": "valid",
+          "detail": ""
+        },
+        {
+          "kind": "sdf",
+          "name": "scriptfile [/SuiteScripts/UE_Set_Memo.js]",
+          "lines": [
+            4
+          ],
+          "status": "invalid",
+          "detail": "",
+          "rules": [
+            "ST012"
+          ]
+        },
+        {
+          "kind": "sdf",
+          "name": "object type usereventscript",
+          "lines": [
+            1
+          ],
+          "status": "valid",
+          "detail": "@NScriptType UserEventScript"
+        }
+      ],
+      "findings": [
+        {
+          "file": "src/Objects/customscript_ue_set_memo.xml",
+          "rule": "ST012",
+          "status": "invalid",
+          "severity": "error",
+          "kind": "sdf",
+          "name": "scriptfile [/SuiteScripts/UE_Set_Memo.js]",
+          "line": 4,
+          "lines": [
+            4
+          ],
+          "message": "The path matches a file only when letter case is ignored. Write the path with the exact case of the file under FileCabinet.",
+          "suggestion": "[/SuiteScripts/ue_set_memo.js]",
+          "advice": null
+        }
+      ]
+    }
+  ],
+  "skipped": [],
+  "limits": [
+    "Static text analysis only. It does not run the script or contact a NetSuite account.",
+    "A clean result does not prove that the script deploys or behaves correctly.",
+    "The catalog covers the modules listed in it for one release. Names outside it are unverified.",
+    "Argument shapes, option names, field ids, record ids and search column names are not checked.",
+    "Object methods are checked only on variables assigned directly from a cataloged factory call or from a context record property of a function parameter, and on parameters named newRecord or oldRecord. A variable that is also assigned from anything else is not judged.",
+    "Aliases that are destructured, renamed, passed to helpers or accessed with brackets are not followed.",
+    "ST008 detects a fixed list of 2.1 syntax features. Other ES2015 and later syntax, such as shorthand properties and destructured parameters, is not detected.",
+    "Absolute module paths are resolved only against FileCabinet in the project. A file that lives only in the account (a bundle or SuiteApp) is listed as not resolved."
+  ]
+}

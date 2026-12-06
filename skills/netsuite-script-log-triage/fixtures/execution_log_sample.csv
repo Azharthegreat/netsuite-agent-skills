@@ -1,0 +1,23 @@
+Type,Date,Time,Script,Deployment,Title,Details
+Debug,12/1/2026,8:59 am,Example Sales Order UE,customdeploy_example_ue_so,beforeSubmit,start
+Debug,12/1/2026,9:00 am,Example Order Sync MR,customdeploy_example_mr,getInputData,1204 rows
+Audit,12/1/2026,9:01 am,Example Nightly Cleanup,customdeploy_example_sched,Cleanup done,removed 12 records
+Audit,12/1/2026,9:02 am,Example Inventory RESTlet,customdeploy_example_rl,get,request ok
+Debug,12/1/2026,9:03 am,Example Sales Order UE,customdeploy_example_ue_so,afterSubmit,done
+Error,12/1/2026,9:10 am,Example Sales Order UE,customdeploy_example_ue_so,Error,"{""type"": ""error.SuiteScriptError"", ""name"": ""SSS_USAGE_LIMIT_EXCEEDED"", ""message"": ""Script Execution Usage Limit Exceeded"", ""id"": ""abc12345600""}"
+Error,12/1/2026,9:25 am,Example Sales Order UE,customdeploy_example_ue_so,Error,"{""type"": ""error.SuiteScriptError"", ""name"": ""SSS_USAGE_LIMIT_EXCEEDED"", ""message"": ""Script Execution Usage Limit Exceeded"", ""id"": ""abc12345601""}"
+Error,12/1/2026,10:05 am,Example Sales Order UE,customdeploy_example_ue_so,Error,"{""type"": ""error.SuiteScriptError"", ""name"": ""SSS_USAGE_LIMIT_EXCEEDED"", ""message"": ""Script Execution Usage Limit Exceeded"", ""id"": ""abc12345602""}"
+Error,12/1/2026,11:40 am,Example Sales Order UE,customdeploy_example_ue_so,Error,"{""type"": ""error.SuiteScriptError"", ""name"": ""SSS_USAGE_LIMIT_EXCEEDED"", ""message"": ""Script Execution Usage Limit Exceeded"", ""id"": ""abc12345603""}"
+Error,12/1/2026,9:40 am,Example Inventory RESTlet,customdeploy_example_rl,Error,"{""type"": ""error.SuiteScriptError"", ""name"": ""SSS_TIME_LIMIT_EXCEEDED"", ""message"": ""Maximum script runtime exceeded""}"
+Error,12/1/2026,2:15 pm,Example Inventory RESTlet,customdeploy_example_rl,Error,"{""type"": ""error.SuiteScriptError"", ""name"": ""SSS_TIME_LIMIT_EXCEEDED"", ""message"": ""Maximum script runtime exceeded""}"
+Error,12/2/2026,1:00 am,Example Order Sync MR,customdeploy_example_mr,MAP_REDUCE_STAGE_ERROR,UNEXPECTED_ERROR: An unexpected error occurred. Error ID: 900100
+Error,12/2/2026,1:01 am,Example Order Sync MR,customdeploy_example_mr,MAP_REDUCE_STAGE_ERROR,UNEXPECTED_ERROR: An unexpected error occurred. Error ID: 900107
+Error,12/3/2026,1:02 am,Example Order Sync MR,customdeploy_example_mr,MAP_REDUCE_STAGE_ERROR,UNEXPECTED_ERROR: An unexpected error occurred. Error ID: 900114
+Error,12/2/2026,3:10 pm,Example Sales Order UE,customdeploy_example_ue_so,Error,INVALID_FLD_VALUE: You have entered an Invalid Field Value 5 for the following field: custbody_example_status
+Error,12/2/2026,3:12 pm,Example Sales Order UE,customdeploy_example_ue_so,Error,INVALID_FLD_VALUE: You have entered an Invalid Field Value 7 for the following field: custbody_example_status
+Error,12/3/2026,4:00 pm,Example Nightly Cleanup,customdeploy_example_sched,Error,RCRD_HAS_BEEN_CHANGED: Record has been changed
+Error,12/3/2026,4:00 pm,Example Nightly Cleanup,customdeploy_example_sched,Error,RCRD_HAS_BEEN_CHANGED: Record has been changed
+Error,12/3/2026,5:30 pm,Example Inventory RESTlet,customdeploy_example_rl,Error,"TypeError: Cannot read properties of undefined (reading 'getValue')
+    at onRequest (/SuiteScripts/example_rl.js:42:17)"
+Error,12/3/2026,6:00 pm,Example Nightly Cleanup,customdeploy_example_sched,Vendor sync failed,"Unable to parse response from vendor endpoint, status 502"
+Emergency,12/4/2026,7:00 am,Example Order Sync MR,customdeploy_example_mr,Fatal,SSS_STATEMENT_COUNT_EXCEEDED: Script Execution Statement Count Exceeded

@@ -1,0 +1,5 @@
+Log Level;Created;Script Name;Subject;Message
+ERROR;2026-12-05 08:00:00;Example Import MR;Error;"{""name"":""SSS_USAGE_LIMIT_EXCEEDED"",""message"":""Script Execution Usage Limit Exceeded""}"
+ERROR;2026-12-05 08:05:00;Example Import MR;Error;"{""name"":""SSS_USAGE_LIMIT_EXCEEDED"",""message"":""Script Execution Usage Limit Exceeded""}"
+DEBUG;2026-12-05 08:06:00;Example Import MR;trace;ok
+ERROR;2026-12-06 09:00:00;Example Export Suitelet;Error;SSS_REQUEST_LIMIT_EXCEEDED: Request limit exceeded

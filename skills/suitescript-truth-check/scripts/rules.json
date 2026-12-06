@@ -1,0 +1,699 @@
+{
+  "schema_version": 1,
+  "rules_version": "1.1.0",
+  "verify_note": "Entry point sets, annotation values and SDF limits were read from the NetSuite Help Center on 2026-11-13. Verify against current documentation before relying on them for a newer release.",
+  "api_versions": [
+    "2.0",
+    "2.x",
+    "2.X",
+    "2.1"
+  ],
+  "module_scopes": [
+    "SameAccount",
+    "TargetAccount",
+    "Public"
+  ],
+  "annotation_tags": [
+    "NApiVersion",
+    "NScriptType",
+    "NModuleScope",
+    "NAmdConfig"
+  ],
+  "script_types": {
+    "ClientScript": {
+      "side": "client",
+      "sdf_object": "clientscript",
+      "entry_points": [
+        "pageInit",
+        "fieldChanged",
+        "postSourcing",
+        "sublistChanged",
+        "lineInit",
+        "validateField",
+        "validateLine",
+        "validateInsert",
+        "validateDelete",
+        "saveRecord",
+        "localizationContextEnter",
+        "localizationContextExit"
+      ],
+      "extra_keys_common": true
+    },
+    "UserEventScript": {
+      "side": "server",
+      "sdf_object": "usereventscript",
+      "entry_points": [
+        "beforeLoad",
+        "beforeSubmit",
+        "afterSubmit"
+      ]
+    },
+    "Suitelet": {
+      "side": "server",
+      "sdf_object": "suitelet",
+      "entry_points": [
+        "onRequest"
+      ]
+    },
+    "Restlet": {
+      "side": "server",
+      "sdf_object": "restlet",
+      "entry_points": [
+        "get",
+        "post",
+        "put",
+        "delete"
+      ]
+    },
+    "ScheduledScript": {
+      "side": "server",
+      "sdf_object": "scheduledscript",
+      "entry_points": [
+        "execute"
+      ]
+    },
+    "MapReduceScript": {
+      "side": "server",
+      "sdf_object": "mapreducescript",
+      "entry_points": [
+        "getInputData",
+        "map",
+        "reduce",
+        "summarize"
+      ],
+      "required": [
+        "getInputData"
+      ],
+      "one_of": [
+        "map",
+        "reduce"
+      ],
+      "extra_keys": [
+        "config"
+      ]
+    },
+    "MassUpdateScript": {
+      "side": "server",
+      "sdf_object": "massupdatescript",
+      "entry_points": [
+        "each"
+      ]
+    },
+    "Portlet": {
+      "side": "server",
+      "sdf_object": "portlet",
+      "entry_points": [
+        "render"
+      ]
+    },
+    "WorkflowActionScript": {
+      "side": "server",
+      "sdf_object": "workflowactionscript",
+      "entry_points": [
+        "onAction"
+      ]
+    },
+    "BundleInstallationScript": {
+      "side": "server",
+      "sdf_object": "bundleinstallationscript",
+      "entry_points": [
+        "beforeInstall",
+        "afterInstall",
+        "beforeUpdate",
+        "afterUpdate",
+        "beforeUninstall"
+      ]
+    },
+    "SDFInstallationScript": {
+      "side": "server",
+      "sdf_object": "sdfinstallationscript",
+      "entry_points": [
+        "run"
+      ]
+    },
+    "EventSubscriber": {
+      "side": "server",
+      "sdf_object": null,
+      "entry_points": [
+        "handle"
+      ]
+    },
+    "ConsolidatedRateAdjustorPlugin": {
+      "side": "verify",
+      "sdf_object": null,
+      "entry_points": null
+    },
+    "CustomGLPlugin": {
+      "side": "verify",
+      "sdf_object": null,
+      "entry_points": null
+    },
+    "CustomTool": {
+      "side": "verify",
+      "sdf_object": null,
+      "entry_points": null
+    },
+    "EmailCapturePlugin": {
+      "side": "verify",
+      "sdf_object": null,
+      "entry_points": null
+    },
+    "PaymentGatewayPlugin": {
+      "side": "verify",
+      "sdf_object": null,
+      "entry_points": null
+    },
+    "PluginTypeImpl": {
+      "side": "verify",
+      "sdf_object": null,
+      "entry_points": null
+    },
+    "PromotionsPlugin": {
+      "side": "verify",
+      "sdf_object": null,
+      "entry_points": null
+    },
+    "ShippingPartnersPlugin": {
+      "side": "verify",
+      "sdf_object": null,
+      "entry_points": null
+    },
+    "TaxCalculationPlugin": {
+      "side": "verify",
+      "sdf_object": null,
+      "entry_points": null
+    }
+  },
+  "generic_entry_point_names": [
+    "get",
+    "post",
+    "put",
+    "delete",
+    "each",
+    "map",
+    "reduce",
+    "render",
+    "execute",
+    "run",
+    "handle"
+  ],
+  "entry_point_hints": {
+    "beforeSave": "beforeSubmit",
+    "afterSave": "afterSubmit",
+    "onSave": "saveRecord",
+    "beforeSaveRecord": "beforeSubmit",
+    "afterSaveRecord": "afterSubmit",
+    "onBeforeSubmit": "beforeSubmit",
+    "onAfterSubmit": "afterSubmit",
+    "onBeforeLoad": "beforeLoad",
+    "beforeRecordLoad": "beforeLoad",
+    "onLoad": "pageInit",
+    "onPageInit": "pageInit",
+    "onInit": "pageInit",
+    "onChange": "fieldChanged",
+    "onFieldChange": "fieldChanged",
+    "onFieldChanged": "fieldChanged",
+    "fieldChange": "fieldChanged",
+    "onSubmit": "saveRecord",
+    "onValidateField": "validateField",
+    "onValidateLine": "validateLine",
+    "onLineInit": "lineInit",
+    "postSource": "postSourcing",
+    "onRequestHandler": "onRequest",
+    "handleRequest": "onRequest",
+    "request": "onRequest",
+    "onGet": "get",
+    "onPost": "post",
+    "onPut": "put",
+    "onDelete": "delete",
+    "doGet": "get",
+    "doPost": "post",
+    "doPut": "put",
+    "doDelete": "delete",
+    "run": "execute",
+    "main": "execute",
+    "getInput": "getInputData",
+    "getInputStage": "getInputData",
+    "summary": "summarize",
+    "summarise": "summarize",
+    "onActionExecute": "onAction"
+  },
+  "member_hints": {
+    "N/record": {
+      "loadRecord": "load",
+      "createRecord": "create",
+      "copyRecord": "copy",
+      "deleteRecord": "delete",
+      "transformRecord": "transform",
+      "submitField": "submitFields",
+      "submitRecord": "Record.save() on the record object",
+      "attachRecord": "attach",
+      "detachRecord": "detach",
+      "lookupFields": "search.lookupFields in N/search",
+      "get": "load",
+      "getRecord": "load",
+      "remove": "delete",
+      "update": "submitFields",
+      "save": "Record.save() on the record object"
+    },
+    "N/search": {
+      "lookupField": "lookupFields",
+      "searchRecord": "create",
+      "createSearch": "create",
+      "loadSearch": "load",
+      "Operators": "Operator",
+      "SummaryType": "Summary"
+    },
+    "N/log": {
+      "info": "audit",
+      "warn": "audit",
+      "warning": "audit",
+      "log": "debug",
+      "trace": "debug",
+      "fatal": "emergency"
+    },
+    "N/runtime": {
+      "getContext": "getCurrentScript, getCurrentSession or getCurrentUser",
+      "getUser": "getCurrentUser",
+      "getScript": "getCurrentScript",
+      "getSession": "getCurrentSession",
+      "getRemainingUsage": "getCurrentScript().getRemainingUsage()",
+      "getFeature": "isFeatureInEffect"
+    },
+    "N/email": {
+      "sendEmail": "send"
+    },
+    "N/file": {
+      "loadFile": "load",
+      "createFile": "create",
+      "deleteFile": "delete",
+      "read": "load"
+    },
+    "N/url": {
+      "resolveURL": "resolveScript, resolveRecord or resolveTaskLink",
+      "resolveSuitelet": "resolveScript"
+    },
+    "N/format": {
+      "dateToString": "format",
+      "stringToDate": "parse",
+      "formatDate": "format",
+      "parseDate": "parse"
+    },
+    "N/http": {
+      "requestURL": "request"
+    },
+    "N/https": {
+      "requestURL": "request"
+    },
+    "N/redirect": {
+      "toURL": "redirect",
+      "toUrl": "redirect"
+    },
+    "N/ui/serverWidget": {
+      "createSublist": "Form.addSublist on the form object",
+      "createField": "Form.addField on the form object"
+    },
+    "N/currentRecord": {
+      "getCurrentRecord": "get"
+    }
+  },
+  "enum_hints": {
+    "N/search.Operator": {
+      "EQUALS": [
+        "EQUALTO",
+        "IS"
+      ],
+      "EQUAL": [
+        "EQUALTO",
+        "IS"
+      ],
+      "EQ": [
+        "EQUALTO",
+        "IS"
+      ],
+      "NOTEQUALS": [
+        "NOTEQUALTO",
+        "ISNOT"
+      ],
+      "NOTEQUAL": [
+        "NOTEQUALTO",
+        "ISNOT"
+      ],
+      "IN": [
+        "ANYOF"
+      ],
+      "NOTIN": [
+        "NONEOF"
+      ],
+      "LIKE": [
+        "CONTAINS"
+      ],
+      "NOTCONTAINS": [
+        "DOESNOTCONTAIN"
+      ],
+      "GREATERTHANOREQUAL": [
+        "GREATERTHANOREQUALTO"
+      ],
+      "LESSTHANOREQUAL": [
+        "LESSTHANOREQUALTO"
+      ],
+      "EMPTY": [
+        "ISEMPTY"
+      ],
+      "NOTEMPTY": [
+        "ISNOTEMPTY"
+      ]
+    }
+  },
+  "nlapi_map": {
+    "nlapiAttachRecord": "record.attach(options)",
+    "nlapiCancelLineItem": "Record.cancelLine(options)",
+    "nlapiCommitLineItem": "Record.commitLine(options)",
+    "nlapiCopyRecord": "record.copy(options)",
+    "nlapiCreateError": "error.create(options)",
+    "nlapiCreateFile": "file.create(options)",
+    "nlapiCreateForm": "serverWidget.createForm(options)",
+    "nlapiCreateList": "serverWidget.createList(options)",
+    "nlapiCreateAssistant": "serverWidget.createAssistant(options)",
+    "nlapiCreateRecord": "record.create(options)",
+    "nlapiCreateSearch": "search.create(options)",
+    "nlapiCreateTemplateRenderer": "render.create()",
+    "nlapiCreateEmailMerger": "render.mergeEmail(options)",
+    "nlapiDateToString": "format.format(options)",
+    "nlapiDeleteFile": "file.delete(options)",
+    "nlapiDeleteRecord": "record.delete(options)",
+    "nlapiDetachRecord": "record.detach(options)",
+    "nlapiDisableField": "Field.isDisabled",
+    "nlapiEscapeXML": "xml.escape(options)",
+    "nlapiExchangeRate": "currency.exchangeRate(options)",
+    "nlapiFindLineItemValue": "Record.findSublistLineWithValue(options)",
+    "nlapiFormatCurrency": "format.format(options)",
+    "nlapiGetContext": "runtime.getCurrentScript(), runtime.getCurrentSession() or runtime.getCurrentUser()",
+    "nlapiGetCurrentLineItemIndex": "Record.getCurrentSublistIndex(options)",
+    "nlapiGetCurrentLineItemText": "Record.getCurrentSublistText(options)",
+    "nlapiGetCurrentLineItemValue": "Record.getCurrentSublistValue(options)",
+    "nlapiGetDepartment": "runtime.getCurrentUser().department",
+    "nlapiGetField": "Record.getField(options)",
+    "nlapiGetFieldText": "Record.getText(options)",
+    "nlapiGetFieldTexts": "Record.getText(options)",
+    "nlapiGetFieldValue": "Record.getValue(options)",
+    "nlapiGetFieldValues": "Record.getValue(options)",
+    "nlapiGetLineItemCount": "Record.getLineCount(options)",
+    "nlapiGetLineItemField": "Record.getSublistField(options)",
+    "nlapiGetLineItemText": "Record.getSublistText(options)",
+    "nlapiGetLineItemValue": "Record.getSublistValue(options)",
+    "nlapiGetLocation": "runtime.getCurrentUser().location",
+    "nlapiGetNewRecord": "context.newRecord in the entry point",
+    "nlapiGetOldRecord": "context.oldRecord in the entry point",
+    "nlapiGetRecordId": "Record.id",
+    "nlapiGetRecordType": "Record.type",
+    "nlapiGetRole": "runtime.getCurrentUser().role",
+    "nlapiGetSubsidiary": "runtime.getCurrentUser().subsidiary",
+    "nlapiGetUser": "runtime.getCurrentUser()",
+    "nlapiInitiateWorkflow": "workflow.initiate(options)",
+    "nlapiInsertLineItem": "Record.insertLine(options)",
+    "nlapiInsertSelectOption": "Field.insertSelectOption(options)",
+    "nlapiLoadConfiguration": "config.load(options)",
+    "nlapiLoadFile": "file.load(options)",
+    "nlapiLoadRecord": "record.load(options)",
+    "nlapiLoadSearch": "search.load(options)",
+    "nlapiLogExecution": "log.debug(options), log.audit(options), log.error(options) or log.emergency(options)",
+    "nlapiLookupField": "search.lookupFields(options)",
+    "nlapiPrintRecord": "render.transaction(options), render.statement(options) and related methods",
+    "nlapiRemoveLineItem": "Record.removeLine(options)",
+    "nlapiRemoveSelectOption": "Field.removeSelectOption(options)",
+    "nlapiRequestURL": "http.request(options) or https.request(options) and the verb methods",
+    "nlapiResolveURL": "url.resolveRecord(options), url.resolveScript(options) or url.resolveTaskLink(options)",
+    "nlapiScheduleScript": "task.create(options)",
+    "nlapiSearchDuplicate": "search.duplicates(options)",
+    "nlapiSearchGlobal": "search.global(options)",
+    "nlapiSearchRecord": "search.create(options) or search.load(options)",
+    "nlapiSelectLineItem": "Record.selectLine(options)",
+    "nlapiSelectNewLineItem": "Record.selectNewLine(options)",
+    "nlapiSendEmail": "email.send(options) or email.sendBulk(options)",
+    "nlapiSetCurrentLineItemText": "Record.setCurrentSublistText(options)",
+    "nlapiSetCurrentLineItemValue": "Record.setCurrentSublistValue(options)",
+    "nlapiSetFieldText": "Record.setText(options)",
+    "nlapiSetFieldTexts": "Record.setText(options)",
+    "nlapiSetFieldValue": "Record.setValue(options)",
+    "nlapiSetFieldValues": "Record.setValue(options)",
+    "nlapiSetLineItemValue": "Record.setSublistValue(options)",
+    "nlapiSetRedirectURL": "redirect.redirect(options), redirect.toRecord(options), redirect.toSuitelet(options) or redirect.toTaskLink(options)",
+    "nlapiStringToDate": "format.parse(options)",
+    "nlapiStringToXML": "xml.Parser.fromString(options)",
+    "nlapiSubmitField": "record.submitFields(options)",
+    "nlapiSubmitFile": "File.save()",
+    "nlapiSubmitRecord": "Record.save(options)",
+    "nlapiTransformRecord": "record.transform(options)",
+    "nlapiTriggerWorkflow": "workflow.trigger(options)",
+    "nlapiVoidTransaction": "transaction.void(options)",
+    "nlapiXMLToPDF": "render.xmlToPdf(options)",
+    "nlapiXMLToString": "xml.Parser.toString(options)",
+    "nlapiYieldScript": "no 2.x equivalent: use a Map/Reduce script",
+    "nlapiSetRecoveryPoint": "no 2.x equivalent: use a Map/Reduce script",
+    "nlobjSearchFilter": "search.createFilter(options)",
+    "nlobjSearchColumn": "search.createColumn(options)",
+    "nlobjError": "error.create(options)"
+  },
+  "legacy_object_methods": {
+    "record.Record": {
+      "getFieldValue": "getValue",
+      "getFieldValues": "getValue",
+      "setFieldValue": "setValue",
+      "setFieldValues": "setValue",
+      "getFieldText": "getText",
+      "getFieldTexts": "getText",
+      "setFieldText": "setText",
+      "setFieldTexts": "setText",
+      "getLineItemCount": "getLineCount",
+      "getLineItemValue": "getSublistValue",
+      "getLineItemValues": "getSublistValue",
+      "setLineItemValue": "setSublistValue",
+      "getLineItemText": "getSublistText",
+      "getLineItemField": "getSublistField",
+      "selectLineItem": "selectLine",
+      "selectNewLineItem": "selectNewLine",
+      "commitLineItem": "commitLine",
+      "insertLineItem": "insertLine",
+      "removeLineItem": "removeLine",
+      "getCurrentLineItemValue": "getCurrentSublistValue",
+      "getCurrentLineItemValues": "getCurrentSublistValue",
+      "setCurrentLineItemValue": "setCurrentSublistValue",
+      "getCurrentLineItemMatrixValue": "getCurrentMatrixSublistValue",
+      "setCurrentLineItemMatrixValue": "setCurrentMatrixSublistValue",
+      "findLineItemValue": "findSublistLineWithValue",
+      "findLineItemMatrixValue": "findMatrixSublistLineWithValue",
+      "getAllFields": "getFields",
+      "getAllLineItemFields": "getSublistFields",
+      "getId": "id (property)",
+      "getRecordType": "type (property)",
+      "createSubrecord": "getSubrecord",
+      "editSubrecord": "getSubrecord",
+      "viewSubrecord": "getSubrecord",
+      "createCurrentLineItemSubrecord": "getCurrentSublistSubrecord",
+      "editCurrentLineItemSubrecord": "getCurrentSublistSubrecord",
+      "viewCurrentLineItemSubrecord": "getCurrentSublistSubrecord",
+      "viewLineItemSubrecord": "getSublistSubrecord",
+      "removeCurrentLineItemSubrecord": "removeCurrentSublistSubrecord",
+      "getMatrixCount": "getMatrixHeaderCount",
+      "getMatrixField": "getMatrixHeaderField",
+      "getMatrixValue": "getMatrixHeaderValue",
+      "setMatrixValue": "setMatrixHeaderValue",
+      "getLineItemMatrixValue": "getMatrixSublistValue",
+      "getLineItemMatrixField": "getMatrixSublistField",
+      "submit": "save",
+      "submitRecord": "save"
+    },
+    "currentRecord.CurrentRecord": {
+      "getFieldValue": "getValue",
+      "getFieldValues": "getValue",
+      "setFieldValue": "setValue",
+      "setFieldValues": "setValue",
+      "getFieldText": "getText",
+      "getFieldTexts": "getText",
+      "setFieldText": "setText",
+      "setFieldTexts": "setText",
+      "getLineItemCount": "getLineCount",
+      "getLineItemValue": "getSublistValue",
+      "getLineItemValues": "getSublistValue",
+      "getLineItemText": "getSublistText",
+      "getLineItemField": "getSublistField",
+      "selectLineItem": "selectLine",
+      "selectNewLineItem": "selectNewLine",
+      "commitLineItem": "commitLine",
+      "insertLineItem": "insertLine",
+      "removeLineItem": "removeLine",
+      "getCurrentLineItemValue": "getCurrentSublistValue",
+      "getCurrentLineItemValues": "getCurrentSublistValue",
+      "setCurrentLineItemValue": "setCurrentSublistValue",
+      "getCurrentLineItemMatrixValue": "getCurrentMatrixSublistValue",
+      "setCurrentLineItemMatrixValue": "setCurrentMatrixSublistValue",
+      "findLineItemValue": "findSublistLineWithValue",
+      "findLineItemMatrixValue": "findMatrixSublistLineWithValue",
+      "getId": "id (property)",
+      "getRecordType": "type (property)",
+      "createSubrecord": "getSubrecord",
+      "editSubrecord": "getSubrecord",
+      "viewSubrecord": "getSubrecord",
+      "createCurrentLineItemSubrecord": "getCurrentSublistSubrecord",
+      "editCurrentLineItemSubrecord": "getCurrentSublistSubrecord",
+      "viewCurrentLineItemSubrecord": "getCurrentSublistSubrecord",
+      "removeCurrentLineItemSubrecord": "removeCurrentSublistSubrecord",
+      "getMatrixCount": "getMatrixHeaderCount",
+      "getMatrixField": "getMatrixHeaderField",
+      "getMatrixValue": "getMatrixHeaderValue",
+      "setMatrixValue": "setMatrixHeaderValue",
+      "getLineItemMatrixValue": "getMatrixSublistValue",
+      "getLineItemMatrixField": "getMatrixSublistField"
+    },
+    "search.Search": {
+      "runSearch": "run",
+      "saveSearch": "save",
+      "getColumns": "columns (property)",
+      "setColumns": "columns (property)",
+      "addColumn": "columns (property)",
+      "addColumns": "columns (property)",
+      "getFilters": "filters (property)",
+      "setFilters": "filters (property)",
+      "addFilter": "filters (property)",
+      "addFilters": "filters (property)",
+      "getFilterExpression": "filterExpression (property)",
+      "setFilterExpression": "filterExpression (property)",
+      "getId": "searchId (property)",
+      "getScriptId": "id (property)",
+      "getIsPublic": "isPublic (property)",
+      "setIsPublic": "isPublic (property)",
+      "getSearchType": "searchType (property)",
+      "deleteSearch": "search.delete(options)"
+    },
+    "search.ResultSet": {
+      "forEachResult": "each",
+      "getResults": "getRange",
+      "getColumns": "columns (property)"
+    },
+    "runtime.Script": {
+      "getSetting": "getParameter",
+      "getDeploymentId": "deploymentId (property)",
+      "getScriptId": "id (property)",
+      "getLogLevel": "logLevel (property)",
+      "getPercentComplete": "percentComplete (property)",
+      "setPercentComplete": "percentComplete (property)"
+    },
+    "runtime.User": {
+      "getRole": "role (property)",
+      "getUser": "id (property)",
+      "getEmail": "email (property)",
+      "getName": "name (property)",
+      "getDepartment": "department (property)",
+      "getLocation": "location (property)",
+      "getSubsidiary": "subsidiary (property)",
+      "getRoleCenter": "roleCenter (property)",
+      "getRoleId": "roleId (property)"
+    },
+    "runtime.Session": {
+      "getSessionObject": "get",
+      "setSessionObject": "set"
+    },
+    "file.File": {
+      "getValue": "getContents",
+      "getName": "name (property)",
+      "setName": "name (property)",
+      "getId": "id (property)",
+      "getSize": "size (property)",
+      "getType": "fileType (property)",
+      "getURL": "url (property)",
+      "getFolder": "folder (property)",
+      "setFolder": "folder (property)",
+      "getDescription": "description (property)",
+      "setDescription": "description (property)",
+      "setEncoding": "encoding (property)",
+      "setIsOnline": "isOnline (property)",
+      "setIsInactive": "isInactive (property)"
+    },
+    "serverWidget.Form": {
+      "addSubList": "addSublist",
+      "addSubTab": "addSubtab",
+      "getSubList": "getSublist",
+      "getSubTab": "getSubtab",
+      "insertSubList": "insertSublist",
+      "insertSubTab": "insertSubtab",
+      "setScript": "clientScriptModulePath or clientScriptFileId (property)",
+      "setTitle": "title (property)",
+      "setFieldValues": "updateDefaultValues"
+    },
+    "http.ClientResponse": {
+      "getBody": "body (property)",
+      "getCode": "code (property)",
+      "getAllHeaders": "headers (property)",
+      "getHeader": "headers (property)"
+    }
+  },
+  "context_record_properties": {
+    "newRecord": "record.Record",
+    "oldRecord": "record.Record",
+    "currentRecord": "currentRecord.CurrentRecord"
+  },
+  "context_record_parameter_names": [
+    "newRecord",
+    "oldRecord"
+  ],
+  "global_modules": {
+    "N/log": "log",
+    "N/util": "util"
+  },
+  "standard_mode_factories": [
+    "N/record.load",
+    "N/record.create",
+    "N/record.copy",
+    "N/record.transform"
+  ],
+  "dynamic_mode_methods": [
+    "selectLine",
+    "selectNewLine",
+    "commitLine",
+    "setCurrentSublistValue",
+    "setCurrentSublistText",
+    "setCurrentMatrixSublistValue"
+  ],
+  "ignored_object_members": [
+    "toString",
+    "valueOf",
+    "hasOwnProperty",
+    "constructor",
+    "then",
+    "catch",
+    "finally"
+  ],
+  "sdf": {
+    "script_id_prefix": "customscript",
+    "deployment_id_prefix": "customdeploy",
+    "script_id_max_length": 40,
+    "script_id_charset": "^[a-z0-9_]+$",
+    "account_folders": [
+      "SuiteBundles",
+      "SuiteApps",
+      ".bundle"
+    ],
+    "verify": "The 40 character limit is stated on the script object XML reference pages. The allowed character set is not stated on the pages read for this file, so a charset problem is reported as a warning. Verify both against the current SDF XML reference."
+  },
+  "script_type_aliases": {
+    "restletscript": "Restlet",
+    "suiteletscript": "Suitelet",
+    "portletscript": "Portlet",
+    "usereventscript": "UserEventScript",
+    "userevent": "UserEventScript",
+    "scheduled": "ScheduledScript",
+    "mapreduce": "MapReduceScript",
+    "massupdate": "MassUpdateScript",
+    "client": "ClientScript",
+    "workflowaction": "WorkflowActionScript",
+    "bundleinstallation": "BundleInstallationScript",
+    "sdfinstallation": "SDFInstallationScript"
+  },
+  "limits": {
+    "max_file_bytes": 2000000,
+    "suggestion_cutoff": 0.6,
+    "client_extra_key_cutoff": 0.85,
+    "max_line_length": 5000
+  }
+}

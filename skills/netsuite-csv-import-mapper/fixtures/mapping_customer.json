@@ -1,0 +1,9 @@
+{
+  "record_type": "customer",
+  "import_type": "add",
+  "external_id_column": "External ID",
+  "required_columns": ["External ID", "Company Name", "Subsidiary"],
+  "non_empty_columns": ["Company Name", "Subsidiary"],
+  "boolean_columns": ["Is Inactive"],
+  "date_columns": {"Start Date": ["%m/%d/%Y", "%Y-%m-%d"]}
+}

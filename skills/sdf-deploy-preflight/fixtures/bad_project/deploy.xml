@@ -1,0 +1,11 @@
+<deploy>
+  <files>
+    <path>~/FileCabinet/*</path>
+    <path>~/FileCabinet/Suitescripts/example/*</path>
+    <path>~/FileCabinet/SuiteScripts/Missing/*</path>
+    <path>FileCabinet/SuiteScripts/example/*</path>
+  </files>
+  <objects>
+    <path>~/Objects/*</path>
+  </objects>
+</deploy>

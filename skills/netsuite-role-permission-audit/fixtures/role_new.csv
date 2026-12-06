@@ -1,0 +1,8 @@
+Permission,Level
+Customers,Edit
+Invoice,Full
+Sales Order,View
+Documents and Files,View
+Employee Record,None
+Custom Record Entries,Edit
+Perform Search,Full

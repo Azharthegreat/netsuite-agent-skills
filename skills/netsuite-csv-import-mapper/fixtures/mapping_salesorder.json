@@ -1,0 +1,22 @@
+{
+  "record_type": "salesorder",
+  "import_type": "add_or_update",
+  "external_id_column": "External ID",
+  "group_by": "External ID",
+  "required_columns": ["External ID", "Customer", "Order Date", "Item", "Quantity"],
+  "non_empty_columns": ["Item", "Quantity"],
+  "first_row_columns": ["Customer", "Order Date"],
+  "body_columns": ["Customer", "Order Date"],
+  "date_columns": {"Order Date": "%m/%d/%Y"},
+  "numeric_columns": {
+    "Quantity": {"min": 0},
+    "Rate": {"min": 0},
+    "Order Line": {"integer": true, "min": 1}
+  },
+  "boolean_columns": ["Is Gift"],
+  "multi_select_columns": {"Sales Channels": "|"},
+  "text_columns": ["UPC Code"],
+  "decimal_mark": ".",
+  "max_records": 25000,
+  "max_lines_per_record": 5000
+}

@@ -1,0 +1,765 @@
+{
+  "schema_version": 1,
+  "about": "Governance unit costs used by governance_guard.py. Editable. Every entry carries units, a source note and the date it was checked. Verify against the current help topic before relying on a figure.",
+  "table_checked": "2026-11-13",
+  "record_classes": {
+    "note": "Record type ids as passed in the type option, lower case. A type missing from every list is priced at the transaction rate and marked assumed. Add your own ids here.",
+    "custom_prefixes": [
+      "customrecord"
+    ],
+    "transaction_prefixes": [
+      "customtransaction",
+      "customsale",
+      "custompurchase"
+    ],
+    "transaction": [
+      "advintercompanyjournalentry",
+      "assemblybuild",
+      "assemblyunbuild",
+      "bintransfer",
+      "binworksheet",
+      "blanketpurchaseorder",
+      "cashrefund",
+      "cashsale",
+      "check",
+      "creditcardcharge",
+      "creditcardrefund",
+      "creditmemo",
+      "customerdeposit",
+      "customerpayment",
+      "customerrefund",
+      "deposit",
+      "depositapplication",
+      "estimate",
+      "expensereport",
+      "fulfillmentrequest",
+      "intercompanyjournalentry",
+      "intercompanytransferorder",
+      "inventoryadjustment",
+      "inventorycostrevaluation",
+      "inventorycount",
+      "inventorystatuschange",
+      "inventorytransfer",
+      "invoice",
+      "itemfulfillment",
+      "itemreceipt",
+      "journalentry",
+      "opportunity",
+      "paycheckjournal",
+      "periodendjournal",
+      "purchasecontract",
+      "purchaseorder",
+      "purchaserequisition",
+      "returnauthorization",
+      "revenuearrangement",
+      "salesorder",
+      "statisticaljournalentry",
+      "storepickupfulfillment",
+      "transferorder",
+      "vendorbill",
+      "vendorcredit",
+      "vendorpayment",
+      "vendorprepayment",
+      "vendorprepaymentapplication",
+      "vendorreturnauthorization",
+      "workorder",
+      "workorderclose",
+      "workordercompletion",
+      "workorderissue"
+    ],
+    "other": [
+      "account",
+      "accountingperiod",
+      "assemblyitem",
+      "billingaccount",
+      "billingschedule",
+      "bin",
+      "bom",
+      "bomrevision",
+      "calendarevent",
+      "campaign",
+      "classification",
+      "competitor",
+      "contact",
+      "costcategory",
+      "couponcode",
+      "currency",
+      "customer",
+      "customercategory",
+      "department",
+      "descriptionitem",
+      "discountitem",
+      "downloaditem",
+      "employee",
+      "entitygroup",
+      "expensecategory",
+      "folder",
+      "giftcertificateitem",
+      "inboundshipment",
+      "inventoryitem",
+      "inventorynumber",
+      "issue",
+      "itemgroup",
+      "itemrevision",
+      "job",
+      "kititem",
+      "lead",
+      "location",
+      "lotnumberedassemblyitem",
+      "lotnumberedinventoryitem",
+      "manufacturingcosttemplate",
+      "manufacturingoperationtask",
+      "manufacturingrouting",
+      "markupitem",
+      "message",
+      "nexus",
+      "noninventoryitem",
+      "note",
+      "otherchargeitem",
+      "othername",
+      "partner",
+      "paymentitem",
+      "paymentmethod",
+      "phonecall",
+      "pricelevel",
+      "projecttask",
+      "promotioncode",
+      "prospect",
+      "role",
+      "salesrole",
+      "salestaxitem",
+      "serializedassemblyitem",
+      "serializedinventoryitem",
+      "serviceitem",
+      "shipitem",
+      "solution",
+      "subscription",
+      "subsidiary",
+      "subtotalitem",
+      "supportcase",
+      "task",
+      "taxgroup",
+      "taxtype",
+      "term",
+      "topic",
+      "unitstype",
+      "vendor",
+      "vendorcategory",
+      "website"
+    ]
+  },
+  "calls": {
+    "N/record.load": {
+      "units": {
+        "transaction": 10,
+        "custom": 2,
+        "other": 5
+      },
+      "priced_by": "record_class",
+      "source": "SuiteScript 2.1 API Governance help topic, N/record table",
+      "checked": "2026-11-13"
+    },
+    "N/record.create": {
+      "units": {
+        "transaction": 10,
+        "custom": 2,
+        "other": 5
+      },
+      "priced_by": "record_class",
+      "source": "SuiteScript 2.1 API Governance help topic, N/record table",
+      "checked": "2026-11-13"
+    },
+    "N/record.copy": {
+      "units": {
+        "transaction": 10,
+        "custom": 2,
+        "other": 5
+      },
+      "priced_by": "record_class",
+      "source": "SuiteScript 2.1 API Governance help topic, N/record table",
+      "checked": "2026-11-13"
+    },
+    "N/record.transform": {
+      "units": {
+        "transaction": 10,
+        "custom": 2,
+        "other": 5
+      },
+      "priced_by": "record_class",
+      "source": "SuiteScript 2.1 API Governance help topic, N/record table",
+      "checked": "2026-11-13"
+    },
+    "N/record.submitFields": {
+      "units": {
+        "transaction": 10,
+        "custom": 2,
+        "other": 5
+      },
+      "priced_by": "record_class",
+      "source": "SuiteScript 2.1 API Governance help topic, N/record table",
+      "checked": "2026-11-13"
+    },
+    "N/record.delete": {
+      "units": {
+        "transaction": 20,
+        "custom": 4,
+        "other": 10
+      },
+      "priced_by": "record_class",
+      "source": "SuiteScript 2.1 API Governance help topic, N/record table",
+      "checked": "2026-11-13"
+    },
+    "N/record.attach": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/record table",
+      "checked": "2026-11-13"
+    },
+    "N/record.detach": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/record table",
+      "checked": "2026-11-13"
+    },
+    "N/search.lookupFields": {
+      "units": 1,
+      "source": "SuiteScript 2.1 API Governance help topic, N/search table",
+      "checked": "2026-11-13"
+    },
+    "N/search.load": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/search table",
+      "checked": "2026-11-13"
+    },
+    "N/search.delete": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/search table",
+      "checked": "2026-11-13"
+    },
+    "N/search.global": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/search table",
+      "checked": "2026-11-13"
+    },
+    "N/search.duplicates": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/search table",
+      "checked": "2026-11-13"
+    },
+    "N/query.runSuiteQL": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/query table",
+      "checked": "2026-11-13"
+    },
+    "N/query.runSuiteQLPaged": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/query table",
+      "checked": "2026-11-13"
+    },
+    "N/query.load": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/query table",
+      "checked": "2026-11-13"
+    },
+    "N/query.delete": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/query table",
+      "checked": "2026-11-13"
+    },
+    "N/http.get": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/http table",
+      "checked": "2026-11-13"
+    },
+    "N/http.post": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/http table",
+      "checked": "2026-11-13"
+    },
+    "N/http.put": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/http table",
+      "checked": "2026-11-13"
+    },
+    "N/http.delete": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/http table",
+      "checked": "2026-11-13"
+    },
+    "N/http.request": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/http table",
+      "checked": "2026-11-13"
+    },
+    "N/https.get": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https table",
+      "checked": "2026-11-13"
+    },
+    "N/https.post": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https table",
+      "checked": "2026-11-13"
+    },
+    "N/https.put": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https table",
+      "checked": "2026-11-13"
+    },
+    "N/https.delete": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https table",
+      "checked": "2026-11-13"
+    },
+    "N/https.request": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https table",
+      "checked": "2026-11-13"
+    },
+    "N/https.requestRestlet": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https table",
+      "checked": "2026-11-13"
+    },
+    "N/https.requestSuiteTalkRest": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https table",
+      "checked": "2026-11-13"
+    },
+    "N/email.send": {
+      "units": 20,
+      "source": "SuiteScript 2.1 API Governance help topic, N/email table",
+      "checked": "2026-11-13"
+    },
+    "N/email.sendBulk": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/email table",
+      "checked": "2026-11-13"
+    },
+    "N/email.sendCampaignEvent": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/email table",
+      "checked": "2026-11-13"
+    },
+    "N/file.load": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/file table",
+      "checked": "2026-11-13"
+    },
+    "N/file.delete": {
+      "units": 20,
+      "source": "SuiteScript 2.1 API Governance help topic, N/file table",
+      "checked": "2026-11-13"
+    },
+    "N/config.load": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/config table",
+      "checked": "2026-11-13"
+    },
+    "N/currency.exchangeRate": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/currency table",
+      "checked": "2026-11-13"
+    },
+    "N/workflow.initiate": {
+      "units": 20,
+      "source": "SuiteScript 2.1 API Governance help topic, N/workflow table",
+      "checked": "2026-11-13"
+    },
+    "N/workflow.trigger": {
+      "units": 20,
+      "source": "SuiteScript 2.1 API Governance help topic, N/workflow table",
+      "checked": "2026-11-13"
+    },
+    "N/transaction.void": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/transaction table",
+      "checked": "2026-11-13"
+    },
+    "N/render.bom": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/render table",
+      "checked": "2026-11-13"
+    },
+    "N/render.packingSlip": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/render table",
+      "checked": "2026-11-13"
+    },
+    "N/render.pickingTicket": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/render table",
+      "checked": "2026-11-13"
+    },
+    "N/render.statement": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/render table",
+      "checked": "2026-11-13"
+    },
+    "N/render.transaction": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/render table",
+      "checked": "2026-11-13"
+    },
+    "N/render.xmlToPdf": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/render table",
+      "checked": "2026-11-13"
+    },
+    "N/redirect.toSavedSearch": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/redirect table",
+      "checked": "2026-11-13"
+    },
+    "N/redirect.toSavedSearchResult": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/redirect table",
+      "checked": "2026-11-13"
+    },
+    "N/recordContext.getContext": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/recordContext table",
+      "checked": "2026-11-13"
+    },
+    "N/action.executeBulk": {
+      "units": 50,
+      "source": "SuiteScript 2.1 API Governance help topic, N/action table",
+      "checked": "2026-11-13"
+    },
+    "N/format/i18n.getCurrencyFormatter": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/format/i18n table",
+      "checked": "2026-11-13"
+    },
+    "N/format/i18n.getNumberFormatter": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/format/i18n table",
+      "checked": "2026-11-13"
+    },
+    "N/llm.generateText": {
+      "units": 100,
+      "source": "SuiteScript 2.1 API Governance help topic, N/llm table",
+      "checked": "2026-11-13"
+    },
+    "N/llm.generateTextStreamed": {
+      "units": 100,
+      "source": "SuiteScript 2.1 API Governance help topic, N/llm table",
+      "checked": "2026-11-13"
+    },
+    "N/llm.evaluatePrompt": {
+      "units": 100,
+      "source": "SuiteScript 2.1 API Governance help topic, N/llm table",
+      "checked": "2026-11-13"
+    },
+    "N/llm.evaluatePromptStreamed": {
+      "units": 100,
+      "source": "SuiteScript 2.1 API Governance help topic, N/llm table",
+      "checked": "2026-11-13"
+    },
+    "N/llm.embed": {
+      "units": 50,
+      "source": "SuiteScript 2.1 API Governance help topic, N/llm table",
+      "checked": "2026-11-13"
+    },
+    "N/llm.reRank": {
+      "units": 50,
+      "source": "SuiteScript 2.1 API Governance help topic, N/llm table",
+      "checked": "2026-11-13"
+    },
+    "N/documentCapture.documentToText": {
+      "units": 100,
+      "source": "SuiteScript 2.1 API Governance help topic, N/documentCapture table",
+      "checked": "2026-11-13"
+    },
+    "N/documentCapture.documentToStructure": {
+      "units": 100,
+      "source": "SuiteScript 2.1 API Governance help topic, N/documentCapture table",
+      "checked": "2026-11-13"
+    },
+    "N/dataset.load": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/dataset table",
+      "checked": "2026-11-13"
+    },
+    "N/dataset.list": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/dataset table",
+      "checked": "2026-11-13"
+    },
+    "N/dataset.listPaged": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/dataset table",
+      "checked": "2026-11-13"
+    },
+    "N/dataset.describe": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/dataset table",
+      "checked": "2026-11-13"
+    },
+    "N/workbook.loadWorkbook": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/workbook table",
+      "checked": "2026-11-13"
+    },
+    "N/workbook.list": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/workbook table",
+      "checked": "2026-11-13"
+    },
+    "N/suiteAppInfo.isBundleInstalled": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/suiteAppInfo table",
+      "checked": "2026-11-13"
+    },
+    "N/suiteAppInfo.isSuiteAppInstalled": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/suiteAppInfo table",
+      "checked": "2026-11-13"
+    },
+    "N/suiteAppInfo.listBundlesContainingScripts": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/suiteAppInfo table",
+      "checked": "2026-11-13"
+    },
+    "N/suiteAppInfo.listInstalledBundles": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/suiteAppInfo table",
+      "checked": "2026-11-13"
+    },
+    "N/suiteAppInfo.listInstalledSuiteApps": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/suiteAppInfo table",
+      "checked": "2026-11-13"
+    },
+    "N/suiteAppInfo.listSuiteAppsContainingScripts": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/suiteAppInfo table",
+      "checked": "2026-11-13"
+    },
+    "N/certificateControl.createCertificate": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/certificateControl table",
+      "checked": "2026-11-13"
+    },
+    "N/certificateControl.deleteCertificate": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/certificateControl table",
+      "checked": "2026-11-13"
+    },
+    "N/certificateControl.findCertificates": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/certificateControl table",
+      "checked": "2026-11-13"
+    },
+    "N/certificateControl.findUsages": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/certificateControl table",
+      "checked": "2026-11-13"
+    },
+    "N/certificateControl.loadCertificate": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/certificateControl table",
+      "checked": "2026-11-13"
+    },
+    "N/piremoval.deleteTask": {
+      "units": 20,
+      "source": "SuiteScript 2.1 API Governance help topic, N/piremoval table",
+      "checked": "2026-11-13"
+    },
+    "N/https/clientCertificate.get": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https/clientCertificate table",
+      "checked": "2026-11-13"
+    },
+    "N/https/clientCertificate.post": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https/clientCertificate table",
+      "checked": "2026-11-13"
+    },
+    "N/https/clientCertificate.put": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https/clientCertificate table",
+      "checked": "2026-11-13"
+    },
+    "N/https/clientCertificate.delete": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https/clientCertificate table",
+      "checked": "2026-11-13"
+    },
+    "N/https/clientCertificate.request": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/https/clientCertificate table",
+      "checked": "2026-11-13"
+    },
+    "N/machineTranslation.translate": {
+      "units": 100,
+      "source": "SuiteScript 2.1 API Governance help topic, N/machineTranslation table",
+      "checked": "2026-11-13"
+    },
+    "N/crypto/certificate.createSigner": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/crypto/certificate table",
+      "checked": "2026-11-13"
+    },
+    "N/crypto/certificate.createVerifier": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/crypto/certificate table",
+      "checked": "2026-11-13"
+    },
+    "N/crypto/certificate.signXml": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/crypto/certificate table",
+      "checked": "2026-11-13"
+    },
+    "N/crypto/certificate.verifyXmlSignature": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/crypto/certificate table",
+      "checked": "2026-11-13"
+    },
+    "N/keyControl.createKey": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/keyControl table",
+      "checked": "2026-11-13"
+    },
+    "N/keyControl.deleteKey": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/keyControl table",
+      "checked": "2026-11-13"
+    },
+    "N/keyControl.findKeys": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/keyControl table",
+      "checked": "2026-11-13"
+    },
+    "N/keyControl.loadKey": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/keyControl table",
+      "checked": "2026-11-13"
+    },
+    "N/auth.changeEmail": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/auth table",
+      "checked": "2026-11-13"
+    },
+    "N/auth.changePassword": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/auth table",
+      "checked": "2026-11-13"
+    },
+    "N/translation.get": {
+      "units": 1,
+      "source": "SuiteScript 2.1 API Governance help topic, N/translation table",
+      "checked": "2026-11-13"
+    },
+    "N/translation.load": {
+      "units": 1,
+      "source": "SuiteScript 2.1 API Governance help topic, N/translation table",
+      "checked": "2026-11-13"
+    },
+    "N/task/accounting/recognition.checkStatus": {
+      "units": 50,
+      "source": "SuiteScript 2.1 API Governance help topic, N/task/accounting/recognition table",
+      "checked": "2026-11-13"
+    }
+  },
+  "methods": {
+    "Record.save": {
+      "units": {
+        "transaction": 20,
+        "custom": 4,
+        "other": 10
+      },
+      "priced_by": "record_class",
+      "source": "SuiteScript 2.1 API Governance help topic, N/record table",
+      "checked": "2026-11-13"
+    },
+    "File.save": {
+      "units": 20,
+      "source": "SuiteScript 2.1 API Governance help topic, N/file table",
+      "checked": "2026-11-13"
+    },
+    "Search.save": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/search table",
+      "checked": "2026-11-13"
+    },
+    "ResultSet.each": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/search table. One charge per each() call, not per result",
+      "checked": "2026-11-13"
+    },
+    "ResultSet.getRange": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/search table. One charge per getRange() call",
+      "checked": "2026-11-13"
+    },
+    "Search.runPaged": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/search table",
+      "checked": "2026-11-13"
+    },
+    "PagedData.fetch": {
+      "units": 5,
+      "source": "SuiteScript 2.1 API Governance help topic, N/search table. One charge per page fetched",
+      "checked": "2026-11-13"
+    },
+    "Query.run": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/query table",
+      "checked": "2026-11-13"
+    },
+    "Query.runPaged": {
+      "units": 10,
+      "source": "SuiteScript 2.1 API Governance help topic, N/query table",
+      "checked": "2026-11-13"
+    },
+    "Task.submit": {
+      "units": {
+        "SCHEDULED_SCRIPT": 20,
+        "MAP_REDUCE": 20,
+        "WORKFLOW_TRIGGER": 20,
+        "CSV_IMPORT": 100,
+        "ENTITY_DEDUPLICATION": 100,
+        "SEARCH": 100,
+        "QUERY": 100,
+        "SUITE_QL": 100,
+        "RECORD_ACTION": 50
+      },
+      "priced_by": "task_type",
+      "source": "SuiteScript 2.1 API Governance help topic, N/task table. Keys are task.TaskType members",
+      "checked": "2026-11-13"
+    },
+    "RecognitionTask.submit": {
+      "units": 20,
+      "source": "SuiteScript 2.1 API Governance help topic, N/task/accounting/recognition table. MergeArrangementsTask.submit and MergeElementsTask.submit",
+      "checked": "2026-11-13"
+    }
+  },
+  "free_modules": {
+    "note": "N/ modules the help topic lists with no units on any module-level call. A call into one of these counts as zero. A call into an N/ module that is neither here nor under calls is reported as not in the table and forces WARN. Governed methods on objects these modules return (Cache.get, Connection.upload and others) are not tracked: see references/unit-costs.md.",
+    "modules": [
+      "N/cache",
+      "N/commerce/recordView",
+      "N/compress",
+      "N/crypto",
+      "N/crypto/random",
+      "N/currentRecord",
+      "N/datasetLink",
+      "N/encode",
+      "N/error",
+      "N/format",
+      "N/log",
+      "N/plugin",
+      "N/portlet",
+      "N/runtime",
+      "N/sftp",
+      "N/task",
+      "N/ui/dialog",
+      "N/ui/message",
+      "N/ui/serverWidget",
+      "N/url",
+      "N/util",
+      "N/xml"
+    ],
+    "source": "SuiteScript 2.1 API Governance help topic: modules whose module-level calls all show no units",
+    "checked": "2026-11-13"
+  }
+}

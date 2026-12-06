@@ -1,0 +1,5 @@
+External ID,Customer,Order Date,Item,Quantity,Rate,Order Line,Is Gift,Sales Channels,UPC Code
+SO-EXAMPLE-001,Example Customer A,01/15/2026,ITEM-100,2,19.99,,FALSE,Web | Phone,012345678905
+SO-EXAMPLE-001,,,ITEM-200,1,5.5,,FALSE,,012345678912
+SO-EXAMPLE-001,,,ITEM-300,10,0.75,,,,
+SO-EXAMPLE-002,Example Customer B,01/16/2026,ITEM-100,5,19.99,,Y,Web,012345678905

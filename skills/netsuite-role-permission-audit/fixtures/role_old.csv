@@ -1,0 +1,8 @@
+Permission,Level
+Customers,Edit
+Invoice,View
+Sales Order,Edit
+Vendor Bill,Full
+Documents and Files,View
+Employee Record,None
+Custom Record Entries,Edit

@@ -1,0 +1,4 @@
+External ID,Company Name,Subsidiary,Is Inactive,Start Date
+CUST-EXAMPLE-1,Example Customer A,Parent Company : Example Subsidiary,FALSE,2026-01-01
+CUST-EXAMPLE-2,Example Customer B,Parent Company : Example Subsidiary,No,01/05/2026
+CUST-EXAMPLE-1,Example Customer C,Parent Company : Example Subsidiary,F,

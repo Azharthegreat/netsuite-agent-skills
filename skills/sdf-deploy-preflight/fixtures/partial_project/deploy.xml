@@ -1,0 +1,8 @@
+<deploy>
+  <files>
+    <path>~/FileCabinet/SuiteScripts/example/a.js</path>
+  </files>
+  <objects>
+    <path>~/Objects/customscript_example_a.xml</path>
+  </objects>
+</deploy>

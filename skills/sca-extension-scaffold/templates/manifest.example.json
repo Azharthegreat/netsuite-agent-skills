@@ -1,0 +1,61 @@
+{
+  "name": "MyExtension",
+  "fantasyName": "My Extension",
+  "vendor": "Acme",
+  "type": "extension",
+  "target": "SCA,SCS",
+  "target_version": {
+    "SCA": "19.2.0",
+    "SCS": "19.2.0"
+  },
+  "version": "1.0.0",
+  "description": "Example extension.",
+  "templates": {
+    "application": {
+      "shopping": {
+        "files": ["Modules/MyModule/Templates/acme_myextension_mymodule.tpl"]
+      },
+      "myaccount": {
+        "files": ["Modules/MyModule/Templates/acme_myextension_mymodule.tpl"]
+      },
+      "checkout": {
+        "files": ["Modules/MyModule/Templates/acme_myextension_mymodule.tpl"]
+      }
+    }
+  },
+  "sass": {
+    "entry_points": {
+      "shopping": "Modules/MyModule/Sass/_myextension-mymodule.scss",
+      "myaccount": "Modules/MyModule/Sass/_myextension-mymodule.scss",
+      "checkout": "Modules/MyModule/Sass/_myextension-mymodule.scss"
+    },
+    "files": ["Modules/MyModule/Sass/_myextension-mymodule.scss"]
+  },
+  "javascript": {
+    "entry_points": {
+      "shopping": "Modules/MyModule/Javascript/Acme.MyExtension.MyModule.js",
+      "myaccount": "Modules/MyModule/Javascript/Acme.MyExtension.MyModule.js",
+      "checkout": "Modules/MyModule/Javascript/Acme.MyExtension.MyModule.js"
+    },
+    "application": {
+      "shopping": {
+        "files": [
+          "Modules/MyModule/Javascript/Acme.MyExtension.MyModule.js",
+          "Modules/MyModule/Javascript/MyModule.View.js"
+        ]
+      },
+      "myaccount": {
+        "files": [
+          "Modules/MyModule/Javascript/Acme.MyExtension.MyModule.js",
+          "Modules/MyModule/Javascript/MyModule.View.js"
+        ]
+      },
+      "checkout": {
+        "files": [
+          "Modules/MyModule/Javascript/Acme.MyExtension.MyModule.js",
+          "Modules/MyModule/Javascript/MyModule.View.js"
+        ]
+      }
+    }
+  }
+}

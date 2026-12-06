@@ -1,0 +1,11 @@
+// Sass partial for the example module. List it in manifest.json under sass.files (load order matters)
+// and, if it is the entry file, under sass.entry_points for each application.
+// Every selector starts with the vendor and extension prefix so it cannot hit core styles.
+
+.acme-myextension-mymodule {
+    margin: 8px 0;
+}
+
+.acme-myextension-mymodule-message {
+    font-size: 14px;
+}
