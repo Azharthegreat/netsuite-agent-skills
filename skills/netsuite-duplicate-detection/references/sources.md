@@ -13,7 +13,7 @@ Oracle NetSuite Help Center pages (https://docs.oracle.com/en/cloud/saas/netsuit
 - section_158513731864.html : SuiteQL Supported and Unsupported Functions (COUNT, LOWER, NVL supported, LISTAGG unsupported)
 - section_156257790831.html : SuiteQL Syntax and Examples (GROUP BY, HAVING, subqueries shown in examples)
 
-Third-party: one guide stating that duplicates inside an import file are not caught (Folio3 article, vendor content, single fact).
+Third-party: one vendor guide states that duplicates inside a single import file are not caught; no Oracle page confirms it, so treat it as "verify in your account".
 
 ## Not verified
 
