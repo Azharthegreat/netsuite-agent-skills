@@ -1,0 +1,20 @@
+{
+  // TypeScript 5 (or 6 with ignoreDeprecations). Emits AMD, which NetSuite loads.
+  // Based on the @hitc/netsuite-types README; check it for your installed version.
+  "compilerOptions": {
+    "module": "amd",
+    "target": "es2023",
+    "moduleResolution": "node10",
+    "strict": true,
+    "removeComments": false,
+    "rootDir": "src/TypeScripts",
+    "outDir": "src/FileCabinet/SuiteScripts",
+    "baseUrl": ".",
+    "paths": {
+      "N": ["./node_modules/@hitc/netsuite-types/N"],
+      "N/*": ["./node_modules/@hitc/netsuite-types/N/*"]
+    }
+    // On TypeScript 6 add: "ignoreDeprecations": "6.0"   (TypeScript 5 rejects that value)
+  },
+  "include": ["src/TypeScripts/**/*.ts"]
+}

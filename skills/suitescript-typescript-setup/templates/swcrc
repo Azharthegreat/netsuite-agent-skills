@@ -1,0 +1,11 @@
+{
+  "_comment": "Save as .swcrc. TypeScript 7 route, per the @hitc/netsuite-types README: module.type amd and importInterop none. Leave SWC's comment handling at its default. The README says jsc.preserveAllComments true moves the @NApiVersion block inside define. Check the compiled file.",
+  "module": {
+    "type": "amd",
+    "importInterop": "none"
+  },
+  "jsc": {
+    "parser": { "syntax": "typescript" },
+    "target": "es2023"
+  }
+}

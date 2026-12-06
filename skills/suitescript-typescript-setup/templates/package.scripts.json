@@ -1,0 +1,12 @@
+{
+  "_comment": "Merge into package.json. Versions are examples: install with npm, then pin what resolves. The build:ts7 route also needs @swc/cli and @swc/core as devDependencies. --strip-leading-paths stops SWC from recreating src/TypeScripts inside the output folder. Ask the user before running installs or deploys.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "build:ts7": "tsc --noEmit && swc src/TypeScripts -d src/FileCabinet/SuiteScripts --strip-leading-paths"
+  },
+  "devDependencies": {
+    "typescript": "5",
+    "@hitc/netsuite-types": "latest"
+  }
+}

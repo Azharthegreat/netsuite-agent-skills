@@ -1,0 +1,85 @@
+<?xml version="1.0"?>
+<!DOCTYPE pdf PUBLIC "-//big.faceless.org//report" "report-1.1.dtd">
+<#--
+  Starting point for an Advanced PDF/HTML transaction template (invoice shape).
+  Paste into the template editor in Source Code mode. Field ids below follow the
+  SuiteScript Records Browser for an invoice. Check each id there, and replace or remove
+  the ones your form does not show. Nothing here is a real company, address or id.
+
+  Rules used (Oracle, Advanced PDF/HTML Templates):
+  - every tag closed, every attribute quoted, & written as &amp;
+  - macros declared in <macrolist>, applied on <body>, with a height
+  - one flat table for lines, header row printed once with item_index
+  - ?html on free text, nsformat_* for money and dates computed in the template
+  This block is a FreeMarker comment, so it is removed before BFO sees the XML.
+-->
+<pdf>
+<head>
+    <style type="text/css">
+        * { font-family: sans-serif; font-size: 9pt; }
+        table { width: 100%; table-layout: fixed; }
+        th { font-weight: bold; padding: 4px 6px; background-color: #e3e3e3; color: #333333; }
+        td { padding: 4px 6px; }
+        p.small { font-size: 8pt; color: #666666; }
+    </style>
+    <macrolist>
+        <macro id="nlheader">
+            <table>
+                <tr>
+                    <td style="font-size: 14pt; font-weight: bold;">${record@title}</td>
+                    <td align="right">${record.tranid@label}: ${record.tranid}<br />${record.trandate@label}: ${record.trandate}</td>
+                </tr>
+            </table>
+        </macro>
+        <macro id="nlfooter">
+            <table>
+                <tr>
+                    <td><p class="small">${companyInformation.companyName}</p></td>
+                    <td align="right"><p class="small">Page <pagenumber /> of <totalpages /></p></td>
+                </tr>
+            </table>
+        </macro>
+    </macrolist>
+</head>
+<body header="nlheader" header-height="60pt" footer="nlfooter" footer-height="30pt" size="Letter">
+
+    <p>${record.entity@label}: ${record.entity?html}</p>
+
+    <#if record.billaddress?has_content>
+    <p>${record.billaddress@label}<br />${record.billaddress?html}</p>
+    </#if>
+
+    <#if record.item?has_content>
+    <table>
+    <#list record.item as item>
+        <#if item_index == 0>
+        <tr>
+            <th width="12%">${item.quantity@label}</th>
+            <th width="48%">${item.description@label}</th>
+            <th width="20%" align="right">${item.rate@label}</th>
+            <th width="20%" align="right">${item.amount@label}</th>
+        </tr>
+        </#if>
+        <tr>
+            <td>${item.quantity}</td>
+            <td>${item.description?html}</td>
+            <td align="right">${item.rate}</td>
+            <td align="right">${item.amount}</td>
+        </tr>
+    </#list>
+    </table>
+    </#if>
+
+    <table>
+        <tr>
+            <td width="70%"> </td>
+            <td width="30%" align="right"><b>${record.total@label}: ${record.total}</b></td>
+        </tr>
+    </table>
+
+    <#if record.memo?has_content>
+    <p class="small">${record.memo?html}</p>
+    </#if>
+
+</body>
+</pdf>

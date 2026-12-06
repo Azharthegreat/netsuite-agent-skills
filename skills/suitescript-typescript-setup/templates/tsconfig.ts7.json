@@ -1,0 +1,16 @@
+{
+  // TypeScript 7 removed AMD output. Use tsc only to type check, and build with SWC (see swcrc).
+  // Per the @hitc/netsuite-types README. Verify against your installed versions.
+  "compilerOptions": {
+    "noEmit": true,
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "target": "es2023",
+    "strict": true,
+    "paths": {
+      "N": ["./node_modules/@hitc/netsuite-types/N"],
+      "N/*": ["./node_modules/@hitc/netsuite-types/N/*"]
+    }
+  },
+  "include": ["src/TypeScripts/**/*.ts"]
+}
